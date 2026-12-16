@@ -1638,6 +1638,231 @@ dialog:has(.sheet9){width:min(644px,calc(100vw - 22px));max-height:94dvh;max-wid
 #workspace.portraitMode .ehrTabs button{min-width:max-content;flex-shrink:0;border-left:0;border-bottom:3px solid transparent;padding:7px 10px}
 #workspace.portraitMode .ehrTabs button[aria-pressed=true]{border-color:#217eb0}
 
+/* Common conversation layout for the interview, pain & medications, and screening. */
+body:has(.roomStream12) .bar{--nav:64px}
+#workspace:has(.roomStream12) #app{max-width:987px}
+.visit12{background:none;border:0;margin:12px 0}
+.visit12 h1{display:flex;align-items:center;gap:10px;font-size:.965rem;color:#233f51;letter-spacing:-.015em;white-space:nowrap}
+.visit12 h1 span{font-size:.86rem;color:#496272;font-weight:510;letter-spacing:0;border-left:1px solid #bfced4;padding-left:10px}
+.tools12{display:flex;gap:16px;align-items:center;margin:0 1px 10px;min-height:32px}
+.tools12 .selector{max-width:210px;min-width:0}
+.tools12 .selector select{min-height:33px;font-size:.84rem;padding-left:31px;padding-right:28px;background:transparent}
+.tools12 .selector .ic{width:15px;left:9px}.tools12 .selector .chev{left:auto;right:8px}
+.visit12 .link,.visit12 .tutorialSwitch{font-size:.845rem;gap:6px;color:#286258;font-weight:580;min-height:32px;text-decoration:none}
+.visit12 .link:hover,.visit12 .tutorialSwitch:hover{text-decoration:underline}
+.visit12 .tutorialSwitch{margin-left:auto;padding:4px;border:0;background:none}
+.visit12 .tutorialSwitch[aria-pressed=true]{background:#d9f1eb;color:#00645b;padding-inline:10px}
+.visit12 .tutorialSwitch .ic{width:17px}
+.visit12 .patient{margin:0;min-height:0;display:flex;align-items:center;gap:16px;background:linear-gradient(105deg,#d6f3eb,#eaf9f5);border:1px solid #c9e9e0;border-radius:16px;padding:12px 18px 12px 14px}
+.visit12 .art{opacity:.68}.visit12 .trace{width:30%;right:17%;opacity:.29}.visit12 .trace svg{max-height:100%}
+.visit12 .photo12{width:70px;height:74px;flex-shrink:0;overflow:hidden;background:#f8fffc;border-radius:12px;box-shadow:0 0 0 1px #0a745d14}
+.photo12 img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.bio12{min-width:0;flex:1}
+.bio12 h2{font-size:1.48rem;color:#064e46;font-weight:755;margin:0 0 5px;overflow-wrap:anywhere;letter-spacing:-.037em}
+.bio12>div{display:flex;flex-wrap:wrap;align-items:center;font-size:.856rem;line-height:1.55;gap:1px 0;color:#2f5260;font-weight:540}
+.bio12 span{white-space:nowrap}
+.bio12 span+span:before{content:"·";display:inline-block;margin:0 7px;color:#56777d}
+.phase12{margin-left:auto;display:flex;align-items:center;gap:7px;min-height:38px;background:#ffffffef;border-radius:9px;padding:6px 11px;font-size:.84rem;color:#174d4e;flex-shrink:0;border:1px solid #aed6cb}
+.phase12 .ic{width:16px;height:16px}
+.phase12:hover{border-color:#007466}
+.menu12{display:grid;gap:5px}
+.menu12 button{display:flex;align-items:center;justify-content:flex-start;padding:11px;border:1px solid transparent;border-radius:10px;gap:12px;font-size:.96rem;line-height:1.35;color:#193947;text-align:left;min-height:48px}
+.menu12 button span{display:grid;place-items:center;border-radius:7px;width:29px;height:29px;flex-shrink:0;background:#eff4f7;color:#4e6573}
+.menu12 button[aria-current]{background:#e8f7f3;border-color:#bee5dc}
+.menu12 button[aria-current] span{color:white;background:#007568}
+.menu12 button b{font-weight:600}
+.menu12 button .ic{width:17px}
+.menu12 button:enabled:hover{border-color:#007766}
+.menu12 button:disabled{color:#627382}
+.menu12 small{margin-left:auto;font-size:.81rem;font-weight:510}
+#app .roomStream12{--px:20px;display:block;max-width:100%;width:100%;padding:0;background:white;margin:0 auto;overflow:visible;border:1px solid #d2dfe3;box-shadow:0 2px 5px #33546106;border-radius:16px}
+#app .roomStream12 .liveTitle{display:flex;align-items:center;justify-content:flex-start;gap:10px 15px;min-height:54px;padding:9px var(--px);border-bottom:1px solid #e2e9ed;flex-wrap:wrap}
+.roomStream12 .liveTitle h2{font-size:1.12rem;color:#172f41;letter-spacing:-.028em}
+.roomStream12 .liveTitle .progress{display:flex;gap:8px;color:#526976;font-size:.827rem;font-weight:540;line-height:1.5}
+.meter12{width:60px;height:5px;border-radius:10px;overflow:hidden;background:#e5ecef}
+.meter12 i{display:block;height:100%;border-radius:inherit;background:#038678}
+.jump12{margin-left:auto;display:flex;gap:12px}
+.jump12 button.link{font-size:.805rem;display:flex;align-items:center;gap:3px;text-decoration:none;min-height:31px;padding:2px 0}
+.jump12 button.link:enabled:hover{text-decoration:underline}
+.jump12 button.link:disabled{color:#758893}
+.jump12 [data-room="start"] svg{transform:rotate(180deg)}
+.jump12 .ic{width:14px;height:14px}
+.thread12{scrollbar-width:thin;scrollbar-color:#b9cfd3 transparent;overflow:auto;overflow-x:hidden;scroll-padding:12px 0;padding:0;min-height:0;max-height:none;overflow-anchor:none;position:relative;outline-offset:-3px;isolation:isolate}
+.thread12.open12{max-height:clamp(242px,calc(100dvh - 610px),385px)}
+.thread12.open12.filing12{max-height:clamp(345px,calc(100dvh - 406px),552px)}
+.thread12.read12{max-height:clamp(360px,calc(100dvh - 400px),670px)}
+.thread12:focus-visible{outline:2px solid #128176}
+.log12{display:flow-root;padding:17px var(--px) 18px;overflow-wrap:anywhere}
+.log12>:first-child{margin-top:0!important}
+.log12>:last-child{margin-bottom:0!important}
+.arrival12{margin:0;color:#2a4758;font-size:.973rem;line-height:1.6}
+.arrival12>div,.arrival12 b,.plan12,.aside12,.log12 .observed{display:flex;align-items:center;gap:7px}
+.arrival12>div{justify-content:space-between;flex-wrap:wrap;gap:5px 16px}
+.arrival12 b{color:#1b665f;font-size:.892rem;font-weight:675}
+.arrival12 .ic,.log12 .ic,.aside12 .ic{width:17px;height:17px}
+.arrival12 em{display:block;margin-top:7px;font-weight:435;color:#2b495b;line-height:1.57}
+.plan12{color:#52707c;font-size:.795rem;font-weight:510;line-height:1.4;gap:6px}
+.plan12 .ic{width:15px}
+.plan12 .link{font-size:inherit;margin-left:4px;min-height:24px}
+.log12 .aside12,.log12 .observed{align-items:flex-start;color:#486476;padding:0;margin:12px 0;line-height:1.53;font-size:.91rem;background:none;border:0;border-radius:0}
+.log12 .observed b{display:none}
+.log12 .observed em{color:inherit}
+.log12 .observed .ic,.aside12 .ic{margin-top:3px}
+.roomStream12 .exchange10{margin-bottom:0}
+.roomStream12 .me7,.roomStream12 .log12 .from7 .finding,.roomStream12 .log12 .line7>div:last-child{line-height:1.48;font-size:.967rem;padding:11px 15px}
+.log12 .me7{max-width:84%;margin-top:15px;border-radius:16px 16px 4px 16px;background:#006e64}
+.log12 .me7>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.log12 .line7,.log12 .from7{margin-top:10px;gap:9px}
+.log12 .turn7+.turn7{margin-top:13px}
+.log12 .line7>div:last-child,.live7 .log12 .from7 .finding{border-radius:16px 16px 16px 4px}
+.log12 .line7>div:last-child,.log12 .incoming8{max-width:calc(100% - 50px);width:fit-content}
+.log12 .incoming8{flex:initial}
+.log12 .line7 b,.live7 .log12 .from7 .speaker{font-size:.81rem;color:#315471;font-weight:680;margin-bottom:2px}
+.log12 .line7 .speaker7,.log12 .from7 .speaker7{width:33px;height:33px;margin-bottom:0}
+.live7 .log12 .from7 .finding{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px;min-width:0;text-align:left;overflow-wrap:anywhere}
+.live7 .log12 .from7 .finding .what{display:block;width:100%;margin:0}
+.live7 .log12 .from7 .finding:not(.filed):not(.corrected){background:#edf7f7;border:1px solid #a1d3cb}
+.live7 .log12 .from7 button.finding:focus-visible,.live7 .log12 .from7 button.finding:hover{border-color:#128c7b;outline-offset:2px}
+.live7 .log12 .from7 button.finding .recordCTA12,.live7 .log12 .from7 .observe9>span:last-child{display:flex;align-items:center;color:white;background:#007367;gap:6px;border-radius:8px;padding:7px 11px;font-weight:620;min-height:34px;font-size:.85rem;margin-top:2px}
+.live7 .log12 .from7 button.finding .recordCTA12 svg,.live7 .log12 .from7 .observe9>span:last-child svg{width:16px;height:16px}
+.live7 .log12 .from7 .filed .tag{margin:0;padding:2px 0;color:var(--dark);font-weight:625;background:transparent;font-size:.78rem}
+.live7 .log12 .from7 .filed[data-finding] .tag:after{content:'·  Edit';color:#486677;font-weight:510;margin-left:1px}
+.log12 .receipt8{display:none}
+.read12 .receipt8{display:flex}
+.live7 .log12 .from7 .corrected{display:flex;flex-direction:row;flex-wrap:wrap}
+.roomStream12 .past7{width:auto;max-width:calc(100% - 43px);background:none;border:none;box-shadow:none;padding:3px;color:#365868;display:flex;margin:6px 0 0 43px;text-align:left;font-size:.82rem}
+.roomStream12 .past7 span{flex:1;min-width:0}
+.roomStream12 .past7 b{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.roomStream12 .log12 .pause8{margin:6px 0;padding:4px 0 4px 10px;background:transparent;border-radius:0;gap:8px}
+.roomStream12 .log12 .pause8 span{font-weight:590;margin-left:0}
+
+
+#app .roomStream12 .composer8,.roomStream12 .record12{padding:15px var(--px) 17px;margin:0;gap:10px;border-top:1px solid #dbe6e8;background:#f7fafb;border-radius:0 0 16px 16px}
+.roomStream12 .cue8{align-items:center;gap:7px 12px}
+.roomStream12 .cue8>div{flex:1 1 250px;align-items:flex-start}
+.roomStream12 .cue8 .ic{margin-top:2px}
+.roomStream12 .cue8 .link{font-size:.812rem;gap:3px;text-decoration:none;margin-left:auto;min-height:25px}
+.roomStream12 .cue8 .link:hover{text-decoration:underline}
+.roomStream12 .cue8 h3{line-height:1.45;color:#183a4b;font-weight:660;letter-spacing:-.012em;font-size:1.01rem}
+.roomStream12 .bridge9{margin:0 0 1px;color:#446573;font-size:.91rem;font-weight:480}
+.roomStream12 .responses8{gap:8px}
+.roomStream12 .reply8{gap:9px;padding:10px 12px;min-height:55px;font-size:.922rem;line-height:1.41;border-radius:11px;grid-template-columns:23px minmax(0,1fr);box-shadow:none;border-color:#ccdbe0}
+.roomStream12 .reply8:enabled:hover{background:#eefaf7;border-color:#008472;box-shadow:0 2px 4px #24515c0d}
+.roomStream12 .reply8:focus-visible{outline-offset:1px;border-color:#087469}
+.roomStream12 .reply8>span:first-child{font-size:.78rem;line-height:1.3;width:23px;height:23px;border-radius:6px}
+.roomStream12 .rule12{text-align:center;display:block;font-size:.795rem;line-height:1.48;color:#506876}
+.roomStream12 .turnTitle,.roomStream12 .log12 .cardTurn .turnTitle{display:flex;align-items:center;justify-content:space-between;border-top:0;margin:14px 0 0;padding:0;gap:10px}
+.roomStream12 .turnTitle h3{font-size:.935rem;letter-spacing:-.01em;color:#3a5869;font-weight:645}
+.roomStream12 .turnTitle .link{font-size:.83rem;gap:6px;white-space:nowrap;min-height:30px}
+.roomStream12 .turnTitle .link .ic{width:16px;height:16px}
+.roomStream12 .log12 .turn7:first-child .turnTitle,.roomStream12 .record12 .turnTitle{margin-top:0}
+.roomStream12 .log12 .turn7:first-child>.me7:first-child{margin-top:0}
+.roomStream12 .record12 .turnTitle h3{font-size:1.03rem;color:#143d51}
+.roomStream12 .formarea{margin:10px 0 0;padding:0;background:none;border:0}
+.roomStream12 .save7{margin:13px 0 0 auto;min-height:45px}
+.roomStream12 .formarea .frow:first-child{margin-top:0}
+.roomStream12 .foot{margin:0;padding:14px var(--px)}
+.roomStream12 .foot.paused7{padding:7px 0;border-top:1px solid #e9eef1}
+.roomStream12 .askChoice{margin:14px auto 18px;width:calc(100% - var(--px)*2)}
+.roomStream12 .summary,.roomStream12 .endDay,.roomStream12 .reviewLaunch{margin:12px var(--px)}
+.roomStream12 .reviewLaunch{width:calc(100% - 2 * var(--px))}
+#app:has(.roomStream12) .bottom{display:none}
+#app:has(.roomStream12) .chart:has(.paused7){margin-top:2px}
+#app:has(.roomStream12) .foot.paused7 .link{font-size:.83rem;font-weight:520;text-decoration:none}
+#app:has(.roomStream12) .foot.paused7 .link:hover{text-decoration:underline}
+#app:has(.roomStream12) .chart .foot.railFoot{padding:14px 0 16px}
+.sheet9 .prompt9{margin-top:13px}
+.sheet9 .place9{font-size:.86rem;gap:3px;line-height:1.37;padding:10px 12px}
+.sheet9 .rest9 .place9{min-height:42px}
+.sheet9 .context9 .reason9{font-size:.83rem;line-height:1.4;margin-bottom:7px;padding-bottom:7px}
+.sheet9 .context9>div{grid-template-columns:88px minmax(0,1fr)}
+.sheet9 .context9>div b{overflow-wrap:anywhere}
+.sheet9 .context9{line-height:1.46;font-size:.925rem}
+@container visit (max-width:660px){
+ .tools12 h1 span,.visit12 .trace{display:none}
+ .visit12 .bio12{flex:1}
+ .visit12 .bio12 h2{font-size:1.27rem}
+ .visit12 .bio12>div{font-size:.82rem}
+ .visit12 .bio12 span:last-child{width:100%}
+ .bio12 span:last-child:before{display:none}
+ .visit12 .photo12{width:62px;height:69px}
+ .visit12 .patient{gap:12px;padding:11px 12px}
+ .meter12{display:none}
+ .jump12{gap:8px}
+ .roomStream12 .liveTitle .jump12 button{font-size:.78rem}
+ .roomStream12 .reply8{padding:10px;font-size:.915rem;gap:7px}
+ .roomStream12 .composer8 .cue8 h3{font-size:.962rem}
+}
+@container visit (max-width:535px){
+ .visit12{margin:9px 0}
+ .tools12{gap:8px;margin:0 0 8px;flex-wrap:wrap}
+ .tools12 h1{font-size:.85rem}
+ .tools12 .selector{max-width:125px;flex:1}
+ .tools12 .selector select{min-height:32px;max-width:100%;padding:0 23px 0 7px;text-overflow:ellipsis;font-size:.79rem}
+ .tools12 .selector .ic:first-child,.visit12 .phase12>span{display:none}
+ .tools12 .selector .ic:last-child{right:5px}
+ .tools12 .tutorialSwitch,.tools12 .link{font-size:.794rem}
+ .tools12 .tutorialSwitch .ic{width:15px}
+ .visit12 .phase12{gap:2px;margin:auto 0;padding:6px 7px;min-height:36px;font-size:.8rem}
+ .visit12 .patient{gap:9px;padding:10px}
+ .visit12 .photo12{width:55px;height:63px}
+ .visit12 .bio12 h2{font-size:1.12rem;margin-bottom:3px}
+ .visit12 .bio12>div{font-size:.78rem}
+ .visit12 .bio12 span+span:before{margin:0 4px}
+ #app .roomStream12{--px:14px}
+ #app .roomStream12 .liveTitle{gap:1px 8px;min-height:46px}
+ .roomStream12 .liveTitle h2{font-size:1.025rem;flex:1 0 auto}
+ .roomStream12 .liveTitle .progress{font-size:.79rem}
+ .jump12{gap:18px;width:100%}
+ .jump12 .link[data-room="latest"]{margin-left:auto;order:3}
+ .arrival12{font-size:.933rem}
+ .arrival12 b{font-size:.858rem}
+ .plan12{font-size:.772rem}
+ .plan12>.ic{display:none}
+ .log12{padding-block:14px}
+ .log12 .me7{max-width:94%}
+ .log12 .from7 .speaker7,.log12 .line7 .speaker7{width:28px;height:28px}
+ .log12 .line7,.log12 .from7{gap:7px}
+ .log12 .line7>div:last-child,.log12 .incoming8{max-width:calc(100% - 35px)}
+ .roomStream12 .me7,.roomStream12 .log12 .from7 .finding,.roomStream12 .log12 .line7>div:last-child{padding:10px 12px;font-size:.937rem}
+ .thread12.open12{max-height:clamp(213px,32dvh,338px)}
+ .thread12.open12.filing12{max-height:clamp(370px,57dvh,490px)}
+ .roomStream12 .responses8{grid-template-columns:1fr;gap:7px}
+ .roomStream12 .reply8{min-height:46px;font-size:.934rem;padding:9px 10px;gap:9px}
+ .roomStream12 .rule12 span{display:none}
+ .roomStream12 .cue8>div{flex:1 1 170px}
+ .roomStream12 .composer8 .cue8 h3{font-size:.949rem}
+ .roomStream12 .cue8 .link{min-height:32px}
+ .roomStream12 .rule12{font-size:.8rem}
+ .roomStream12 .record12 button.save7{width:100%}
+}
+@media(max-width:540px){
+ .sheet9 .tag9{font-size:.84rem;gap:4px}
+ .sheet9 .place9{padding:9px;font-size:.81rem}
+ .sheet9 .tag9 .ic{width:16px;height:16px}
+ .sheet9 .context9>div{display:block}
+ .sheet9 .context9 b{margin-right:6px}
+ .sheet9 .context9{font-size:.883rem}
+}
+
+
+#app .thread12.read12{height:auto;max-height:clamp(350px,calc(100dvh - 400px),655px)}
+#app .roomStream12 .log12 .cardTurn:empty{display:none}
+.thread12.above12{mask-image:linear-gradient(to bottom,transparent,black 14px)}
+.thread12.above12:focus-visible{mask-image:none}
+.roomStream12 .log12 .turn7+.cardTurn{border-top:1px solid #e7edee;padding-top:11px;margin-top:15px}
+.roomStream12 .log12 .turn7+.cardTurn .turnTitle{margin-top:0}
+.roomStream12 .log12 .turn7.cardTurn:has(.turnTitle:only-child){padding-block:9px 0}
+.roomStream12 .log12 .turn7.cardTurn:has(.turnTitle:only-child) .turnTitle{margin-bottom:0}
+.stepHelper12:empty{display:none}
+.stepHelper12 #tour7{position:relative;z-index:1;max-width:none;inset:auto;margin:0 0 2px;width:100%;padding:6px 11px 9px;border-radius:11px;box-shadow:0 3px 10px #17394e1c}
+.stepHelper12 #tour7 p{font-size:.87rem}
+.stepHelper12 #tour7 .guideLine{margin:0}
+.stepHelper12 #tour7.small{width:fit-content;padding:2px 5px}
+.stepHelper12 #tour7 button{min-width:30px}
+#app .composer8:has(.stepHelper12 #tour7) .rule12{display:none}
+.log12 .filed12{color:#257266;font-weight:540;margin-left:2px}
+
 </style>
 </head>
 <body>
@@ -1975,6 +2200,176 @@ const visual=[
  ['Walks in without assistance. Speech is clear and the patient pauses to check dates on a phone.','Sits near the edge of the chair with hands clasped. Speech is clear and audible.','Places a bag beside the chair and leans forward to hear the questions.','Takes a seat independently, makes intermittent eye contact and checks a written list before replying.'],
  ['Takes short, even steps and uses both armrests to sit down.','Places a folder on the lap, puts on reading glasses and checks the visit slip.','Walks in at a measured pace and turns the chair slightly to face you.','Takes a seat slowly and asks you to face the chair while speaking.']
 ]
+// Arrival scenes use a private random stream. They never consume clinical draws or affect scores.
+const roomOpen12=[
+ ['@ rests against a parent’s chest, one cheek on a folded cloth. A steady hand supports ^ head and neck as the two settle into the chair.','@ comes into the room cradled in both arms, a palm behind ^ head. A small hand opens near the edge of the blanket as the door closes.','A parent draws back a cotton wrap so you can see @’s face. The baby blinks and nestles against the supporting arm.'],
+ ['@ comes in on a parent’s hip. A set of keys jingles as the parent sits down, and the child reaches for the bright plastic tag.','A parent settles @ on a knee. One small fist clutches a sleeve just above the elbow.','@ leans against a parent’s shoulder, watching the door swing shut. Once seated, the two turn to face you.'],
+ ['@ stops just inside the door and peers around a parent’s side. After a glance at the pictures on the wall, the child comes closer.','@ follows a parent into the room, holding a small toy. They pull two chairs together by the wall.','@ studies the picture on the wall while a parent puts a bag down. The two sit down together, knees just touching.'],
+ ['@ takes the seat next to a parent and looks around. The paper on the exam table rustles as the parent sets down a bag.','@ and a parent arrive together. A backpack rests by ^ shoes, one strap looped around an ankle.','@ sits beside a parent with a backpack tucked under the chair. The parent sets the intake paperwork on the counter within reach.'],
+ ['@ takes the chair next to a parent. You sit down and turn the screen so you can see them both.','@ looks up from a phone when you introduce yourself. A parent sits nearby, holding the registration slip on one knee.','@ steps into the room first. A parent takes the seat closest to the wall, leaving the chair by the desk free for ~.'],
+ ['@ settles beside a parent, glancing toward the door as it swings shut. The parent leaves the paperwork on the desk.','@ sets a phone on silent before sitting down. A parent pulls over a second chair, leaving space for you to sit at eye level.','@ takes the chair nearest the desk. A parent takes the other seat, glancing over when you ask how to pronounce the name on the chart.'],
+ ['@ settles into the chair beside the exam table. As the door closes, the voices from the hall fade and the room goes quiet.','@ looks up from a check-in slip as you come in. A bag rests on the floor beside the chair.','@ turns toward you as you come in. The paper on the exam table crinkles as you pull the stool over to sit at eye level.','@ is seated a little forward in the chair by the desk. A strip of window light crosses the desk as you turn to face each other.'],
+ ['@ sits facing the door with a folded visit slip on one knee. The paper has worn soft along the fold.','@ looks up as you step inside. A folder rests on the chair alongside, its edges worn smooth where it opens.','@ is seated beside the exam table. The sounds from the hallway grow quieter as the door swings shut behind you.','@ turns toward you at the sound of a knock. A pair of reading glasses sits on top of the paperwork by the chair.']
+]
+// Each vignette sets up the later chartable cue without disclosing a history, diagnosis or score.
+const roomDetails12={}
+function describeGroup12(groups,...lines){for(const key of groups)roomDetails12[key]=lines}
+describeGroup12([1,69],'A few pale flakes stand out against the dark fabric beneath the baby’s head. A fingertip brushes one away.','In the light from the window you notice a few fine flakes along the hairline.')
+describeGroup12([2],'There’s a small container of food in an open bag. @ looks at it briefly and turns away.','There are two small snack containers on the chair. The parent sets one within reach and waits.')
+describeGroup12([3,4,67,97],'A crumpled tissue sits next to an open packet. You hear a soft sniff during a lull in the room.','There’s a pause as @ reaches for a tissue. A faint nasal sound carries across the desk.')
+describeGroup12([5,6,20,37,72,75,82],'@ is seated upright. When you ask about the trip into the room, there’s a brief pause before the conversation gets going.','You can see the rise and fall of the shoulders from where you sit. @ takes a moment to settle before introductions.')
+describeGroup12([7,12,38,55],'There’s a long blink and a pause before @ looks back up. Voices carry through the door from the hallway.','@ shifts a little farther back in the seat, shoulders rounded, and blinks slowly in the light.')
+describeGroup12([8,64,76],'Two lines on a page of results have been marked. @ keeps the page open to the same spot while you get settled.','A folded printout rests beside the intake slip. One corner has been turned down to mark a page of results.')
+describeGroup12([9,23,27,40,65,74],'A small bottle and a folded cloth are within reach. A supporting hand shifts a little higher up ^ back.','A clean cloth is tucked under ^ chin. A partly used bottle stands upright in the side pocket of the bag.')
+describeGroup12([10,17,28],'A page of notes lies open, with a few dates underlined. @ looks from the page to the cabinet across the room.','A small toy rolls against the edge of the chair. @ follows it with a glance and looks back at the parent.')
+describeGroup12([11,21,36,41,89],'A form has been folded into quarters and opened again. A narrow tab marks a space near the bottom for a signature.','One sheet is set apart from the others, turned so you can read the heading. A paper clip marks a page near the back.')
+describeGroup12([13,32,51,85,86],'@ remains seated as the room is arranged. A staff member stays within reach for changes in position.','@ settles back with both feet resting on the floor. There’s a clear path beside the chair and a staff member nearby to assist.')
+describeGroup12([15,48],'Even in the warm room, @ keeps a sweatshirt on with the cuffs pulled well over the wrists.','@ stays bundled in a sweatshirt, shifting a little as the air from the ceiling vent starts up.')
+describeGroup12([16,25,31,35,58,59,62,84,95,99],'A photo is ready on a phone, with the date still visible at the top. The screen is turned toward the light.','The overhead light casts a shadow across the chair. A small change in position brings the skin into clearer view.')
+describeGroup12([18,26,39,42,53,57,83,98],'You hear a short cough and then a quiet stretch as everyone settles. A box of tissues sits near the edge of the counter.','You hear a cough as you get ready to speak. A fresh tissue comes out of the box on the counter.')
+describeGroup12([22,34,63,70,94],'@ stays upright, resting the forearms on the chair arms. You can hear a breath in the pause between short phrases.','@ sits forward with shoulders slightly lifted. There’s a pause for breath as you finish introducing yourself.')
+describeGroup12([24,46,96],'@ blinks several times under the light. A small glint of moisture collects at the corner of one eye.','Light from the doorway falls across the face. @ blinks, looks away from the light, then looks back.')
+describeGroup12([29,78,90],'The fan comes on with a low hum. @ turns a little sideways and watches your face closely when you speak.','When you speak from beside the desk, @ turns to keep your face in view, even as you reach for the chart.')
+describeGroup12([43,66,93],'@ brings the print on the intake sheet closer, shifts it away, and settles on a position under the light.','The print on a nearby page is small. @ changes the angle of the sheet a few times before setting it down.')
+describeGroup12([44,54,79,91],'@ lowers into the chair carefully and spends a moment finding a position before looking back up.','@ makes a small adjustment in the chair and pauses. The next change in position is slow and deliberate.')
+describeGroup12([45,68,71,73],'A small stack of papers is arranged by date. @ looks back and forth between two pages that have handwritten notes in the margins.','@ has brought a folder with several slips tucked inside. A handwritten list of questions sits on top.')
+describeGroup12([47,50],'@ keeps the head tilted a little to the left. The shoulder on that side inches up toward ^ ear.','As the room goes quiet, @ lifts a hand toward the left side of the face, then lets it fall back into the lap.')
+describeGroup12([49,56,80,92],'One arm rests close to the body. @ takes a moment to arrange the paperwork so it can be reached with the other hand.','Both forearms rest in ^ lap. @ adjusts one hand with the other before looking back up at you.')
+describeGroup12([52,81],'The lower edges of both trouser legs sit just above the shoes. You can see faint lines at the tops of the socks.','@ moves both feet forward under the light. The fabric of the socks is taut just above the tops of the shoes.')
+describeGroup12([60,87,88],'There’s a dated record on the desk with small handwritten numbers in the margin. @ has left a space underneath the last entry.','@ puts a card with several readings on top of the visit slip, turning it so the figures face you.')
+describeGroup12([77,100],'A bottle of water sits nearby with the cap loose. @ pauses and takes a small sip as you get settled.','There’s a small drink within reach. After a small sip, @ carefully sets it down.')
+describeGroup12([101,102,103,104,105,106],'A calendar is open on a phone. @ checks a date, locks the screen and turns toward you as the door closes.','@ keeps a small note with several dates close at hand, glancing at it when the computer brings up the visit date.')
+describeGroup12([107],'A clean dressing peeks out from beneath the left sleeve. @ rests the forearm on the table and keeps the fabric clear of the bandage.','The left cuff is rolled partway back. A narrow strip of white dressing shows as @ settles the forearm on the edge of the desk.')
+
+
+const bedside12={
+ worried:['@ looks from your face to the equipment and back. The first few words run together. There’s a brief silence while you take them in.','@ keeps glancing at the monitor, then back at you. You can hear a slight tremor in the first few words.'],
+ quiet:['@ speaks softly, leaving a few seconds of quiet before answering. When you wait, the next reply comes a little more easily.','@ gives a small nod at the introduction. You lean in to hear the quiet greeting.'],
+ low:['@ gives a small shrug. The first answer is brief, followed by a stretch of silence while you wait.','@ glances away as you introduce yourself, then turns back and answers in a few words.'],
+ precise:['@ checks the spelling on the visit slip before handing it back, speaking slowly enough for you to follow each detail.','@ smooths out a crease in the visit slip. The first few details come out carefully, one at a time.'],
+ rushed:['@ looks at the time and keeps the phone in sight. The first few words come in quick succession.','@ takes a quick look at the clock. The greeting comes before you’ve quite finished introducing yourself.'],
+ minimizing:['@ offers a quick smile and a small shrug. The voice gets quieter as the conversation turns toward the visit.','@ gives a short laugh during introductions and waves away an offer to move the chair closer.'],
+ curious:['@ follows your movements as you get settled, looking from the computer to the equipment on the wall.','@ leans forward for a better view of the screen, then looks up at you with eyebrows raised.'],
+ talkative:['@ begins talking as soon as you sit down. One detail leads quickly into the next, with little pause for a question.','@ greets you before you reach the desk and keeps talking as you turn to listen.'],
+ guarded:['@ looks over toward the closed door before speaking. The voice drops when footsteps pass in the hall.','A voice carries in from the corridor. @ waits for it to fade before answering, keeping the first reply short.']
+}
+function arrivalStory12(c){
+ const random=chartRandom11(c,'arrival12'),pick=pool=>pool[Math.floor(random()*pool.length)]
+ const name=given(c),a=years(c),group=c.ros?.group||0
+ const female=!!faces[c.pic][3],he=female?'she':'he',his=female?'her':'his',him=female?'her':'him'
+ const parent=c.parent==='Father'?'father':c.parent==='Mother'?'mother':'parent'
+ const guardian=c.g<3||!!c.parent&&c.talk?.[0]?.lines[0].speaker===c.parent
+ const cap=t=>t.charAt(0).toUpperCase()+t.slice(1)
+ const fill=(text,subject)=>text.replace(/@/g,(m,i)=>i===0||text.slice(i-2,i)==='. '?cap(subject):subject)
+   .replace(/\b[Aa] parent\b|\b[Tt]he parent\b/g,m=>m===cap(m)?cap(his)+' '+parent:his+' '+parent)
+   .replace(/\bthe (forearms?|wrists|head|face|lap|left sleeve|feet|cheek|shoulders|right leg|body|shoes|socks)\b/g,his+' $1')
+   .replaceAll('^',his).replaceAll('~',him)
+ let entrance=pick(roomOpen12[c.g])
+ if(entrance.startsWith('A parent '))entrance=entrance.replace('A parent',name+'’s '+parent).replace('@’s',his).replace('@',him)
+ else entrance=entrance.replace('@',name).replace('@',cap(he)).replace('The child ',cap(he)+' ').replace('the child ',he+' ')
+ entrance=fill(entrance,he)
+ let detail=roomDetails12[group]?pick(roomDetails12[group]):'From your seat beside the desk, you have a clear view of ^ expression each time you look up from the chart.'
+ if(group===47&&a<3)detail='@ presses the left side of the face into a familiar shoulder. One hand comes up to ^ cheek and stays there.'
+ if(group===54)detail='One foot stays a little way off the floor. @ takes time to get comfortable, leaving room for the right leg.'
+ if(group===79||group===44)detail='@ shifts the feet slightly to one side and uses the arm of the chair for support. Each shift in weight takes a few seconds.'
+ if(group===45)detail='A family member sits close by. @ checks a handwritten list with several small additions in the margins, then looks over at the person beside ~.'
+ if(group===73)detail='@ unfolds a dated list of questions and spreads it across ^ knees. Several lines have check marks in the margin.'
+ if(group===64)detail='@ takes a folded health questionnaire out of a bag. One of the questions has a small circle beside it in blue ink.'
+ if(group===42&&c.g===0)detail='A short cough interrupts the quiet. A hand rests lightly on the baby’s back, moving a little with each breath.'
+ if(group===97&&a<3)detail='A tissue peeks out of a sleeve. As ^ nose is gently wiped, @ turns away for a moment and then faces you again.'
+ if(group===100&&c.g===0)detail='A bottle stands upright in the pocket of a bag by the chair. The milk line is still near the top.'
+ if(group===48)detail='@ leans back, chin tucked down, and stifles a yawn. When your stool squeaks, ^ eyes open a little wider.'
+ if(group===85)detail='@ sits back and lets both feet rest on the floor. A folded wellness questionnaire lies on the counter beside you.'
+ if(group===107)detail=pick(['The fabric over ^ left arm bunches at the wrist. A narrow edge of white gauze shows when @ reaches for the check-in slip.','You catch a glimpse of clean gauze under the left sleeve. @ uses only ^ right hand to move the chair in.'])
+ if([5,6,20,37,72,75,82].includes(group))detail=pick(['You can see the rise and fall of ^ chest through a loose shirt. @ straightens up when you turn to face ~.','@ sits upright, hands resting just above ^ knees. You can hear each breath clearly in the stillness between passing footsteps.'])
+ if(c.urgent&&!c.urgent.priority)detail+=' @ is alert and breathing comfortably at rest.'
+ // Each speech pattern follows the actual person who gives the opening history.
+ const style=c.voice?.lead||'quiet'
+ let voice=pick(bedside12[style]||bedside12.quiet)
+ if(guardian&&c.g===0&&/chair closer/.test(voice))voice='@ gives a short laugh and glances down as a small hand brushes against a sleeve.'
+ const lead=guardian?his+' '+parent:c.parent?name:he
+ const transition=c.g===0?[
+  'A small hand curls around a finger as you draw closer to listen.',
+  'A soft rustle from the exam table draws a brief flutter of ^ eyelids.',
+  'You can follow the movement of ^ chest against the cloth as you pull your stool closer.'
+ ]:a<6?[
+  '@ reaches back for a familiar hand when the stool rolls forward.',
+  'The wheels of the stool squeak. @ turns to see where the sound came from.',
+  'You crouch down to say hello. @ studies the badge clipped to your shirt.'
+ ]:a<13?[
+  '@ traces a seam in the seat with one finger while you open the chart.',
+  'Your badge swings as you sit down. @ reads the name on it under ^ breath.',
+  'You say hello at eye level. @ returns the greeting with a quick nod.'
+ ]:a<18?[
+  'When you direct your greeting to ~, @ turns a little farther toward you.',
+  'The two of them exchange a brief glance as you check the name on the chart.',
+  'There’s a moment of quiet while you draw your stool closer and greet them both.'
+ ]:[
+  'As you open the chart, @ follows the movement of your hands across the keys.',
+  'The monitor chimes. @ glances at the screen and turns a little farther toward you.',
+  'You move the keyboard aside. @ meets your eyes across the corner of the desk.',
+  'A cart rattles past in the hall. @ turns briefly toward the sound.',
+  'When you say ^ name, @ acknowledges you with a slight tilt of the chin.'
+ ]
+ let bridge=pick(transition)
+ const context={stress:'A glance lingers on the blood pressure cuff hanging beside the chair.',walk:'A little color lingers in ^ cheeks after the walk down the long hallway.',cry:'@ moves a little closer to ^ '+parent+' when the cuff comes into view.'}[c.context?.type]
+ if(context&&c.g!==0)bridge=context
+ if(/introduc/.test(entrance)&&/introduc/.test(voice))entrance=entrance.replace('when you introduce yourself','at the sound of your knock')
+ if(/phone/.test(entrance+detail)&&/phone/.test(voice))voice='@ checks the wall clock twice. You can hear the pace of the conversation pick up before the first sentence is over.'
+ if(/quiet/.test(entrance+detail)&&/quiet/.test(voice))voice=voice.replace('quiet greeting','greeting').replace('a few seconds of quiet','a few seconds')
+ if(/pause/.test(detail)&&/pause/.test(voice))voice=voice.replace('little pause for a question','little space for a question')
+ if(style==='guarded'&&/hall|corridor/.test(bridge))bridge='You set the chart aside for a moment and turn your stool to face ~.'
+ if(style==='talkative')voice=voice.replace('as soon as you sit down','as soon as you say hello').replace('before you reach the desk','with a wave')
+ if(/screen|monitor/.test(voice)&&/screen|monitor/.test(bridge))bridge='A cart rattles past in the hall. @ turns briefly toward the sound.'
+ return [entrance,fill(detail,he),fill(bridge,he),fill(voice,lead)].join(' ')
+}
+const urgentDetails12={
+ 'Intake and urine output':'The caregiver holds the drink close by. The child watches the movement, then turns back toward the familiar voice.',
+ 'Worsening wound':'A thin outline is still visible along part of the skin. The edge of the redness is easy to compare with the ink.',
+ 'Persistent vomiting':'A staff member holds the basin steady. Between episodes the patient looks up at the sound of voices nearby.',
+ 'Fever after treatment':'A folded sheet of discharge instructions lies open beside the patient, with the date visible at the top.',
+ 'Pain after a fall':'The injured arm is held close to the body. The hand remains in view as the team gathers around.',
+ 'New swelling':'Both legs are visible from where you stand. The difference in contour is most apparent just below the knees.',
+ 'Reduced feeds':'The caregiver holds a partly full bottle in view. The child turns back toward the caregiver’s shoulder.',
+ 'Fever in early infancy':'A small blanket is tucked around the infant. The caregiver keeps the baby close and shows the temperature recorded earlier.',
+ 'Breathing change':'The movement is visible with each breath, even from the doorway. The team is already at the patient’s side.',
+ 'Allergic reaction':'The change in the sound of breathing carries across the room. A staff member stays beside the patient.',
+ 'Change in responsiveness':'The team is close enough to speak directly to the patient. Voices in the room draw little visible reaction.',
+ 'Sudden weakness':'The asymmetry is still visible as the patient faces the team. The staff member at the bedside notes the time.',
+ 'Chest pressure':'Moisture is visible along the hairline. The patient remains still as the team arrives alongside.',
+ 'New confusion':'A familiar voice draws the patient’s attention briefly. The gaze moves between the people in the room.',
+ 'Ongoing seizure':'The movements are still visible as the team notes the elapsed time. Staff are at the patient’s side.',
+ 'Collapse':'The patient remains where the team can see the face and chest. There is little change when staff speak.',
+ 'Poor intake after illness':'A drink sits within reach. The patient looks up at the sound of a voice near the bedside.',
+ 'Recurrent fever':'The face looks flushed under the room light. The patient turns toward the speaker at the first greeting.',
+ 'Vomiting after travel':'A basin rests within reach. The patient shifts slightly and looks up briefly when the team speaks.',
+ 'Joint symptoms':'The difference between the knees is visible under the room light. The affected leg is held still.',
+ 'Hand swelling':'The two hands look different in outline, particularly across the knuckles. The fingers remain visible.',
+ 'Sudden palpitations':'The patient pauses between remarks and keeps looking down toward the wrist as staff gather nearby.',
+ 'Swallowing difficulty':'The noise is audible over the voices in the room. The forward posture is unchanged as staff arrive.',
+ 'Breathing pauses':'The child remains supported in the caregiver’s arms. The pauses in chest movement are visible from beside them.',
+ 'Staring episode':'The gaze remains fixed while voices move closer. A staff member beside the patient checks the time.',
+ 'Rapid deterioration':'The effort is visible from the doorway. Staff are gathered at the patient’s side as the sounds of breathing continue.',
+ 'Sudden speech change':'A staff member leans close to hear the patient. The words remain difficult to make out.',
+ 'Severe headache':'The team is beside the patient. A voice close by draws only a brief change in expression.',
+ 'Chest and jaw discomfort':'The patient remains seated, holding the same position as a staff member draws close to hear.',
+ 'Symptoms after delivery':'The breaks in speech are audible even from several feet away. A companion stays close to the patient.',
+ 'Pregnancy warning signs':'The patient turns away from the ceiling light. The available prenatal paperwork lies open within sight of the team.'
+}
+function setArrival12(c){
+ if(!c||c.arrival12||!c.registry||!c.observation)return
+ const u=c.urgent
+ if(u?.priority){
+  const detail=urgentDetails12[c.kind]||'The patient remains in view as the team at the bedside notes the time.'
+  u.sign=c.observation=u.sign+' '+detail
+ }else{
+  c.observation=arrivalStory12(c)
+  if(u&&u.sign)u.sign=u.sign.replace(' There are no clinic emergency warning signs.','')
+ }
+ c.arrival12=true
+}
+
+
 function appearance(c,scene){
  const hello=c.g<3?'The parent confirms the name and birth date.':c.g<6?'The parent stays for intake.':'The patient confirms the name and birth date.'
  const note=pick(visual[c.g])
@@ -3332,7 +3727,7 @@ function immediateCase(c,s,scene){
  urgentCapture(c,scene)
  if(c.g<6)makeGrowth(c)
  registration(c);metricStation(c);attachNotes(c);if(c.growth)growthExercise(c)
- c.plan=[7,8,2];c.phase=7;s.c=c
+ setArrival12(c);c.plan=[7,8,2];c.phase=7;s.c=c
  return c
 }
 
@@ -6153,6 +6548,7 @@ function assemble(s,first=false,number=0){
  if(c.urgent)c.plan=[7,...full,8]
  deepenVisit(c,scene,first)
  initializeVoices(c,first)
+ setArrival12(c)
  c.phase=c.plan[0]
  s.c=c
  return c
@@ -6457,6 +6853,7 @@ try{
 }catch{s=empty();canSave=false}
 beginCareer(s)
 for(const c of [s.c,s.shiftHold,s.held,s.parked?.c]){continueConversation(c);readyDialogue(c);prepareIntake(c);initializeVoices(c,c?.shift?.day===1&&c?.n===1)}
+for(const c of [s.c,s.shiftHold,s.held,s.parked?.c])if(c&&!over(c)&&!c.retry)setArrival12(c)
 while(s.stats.by.length<metricNames.length)s.stats.by.push([0,0])
 function save(){
  try{localStorage.setItem(stored,JSON.stringify(s));canSave=true}
@@ -6466,6 +6863,7 @@ const jump=()=>{window.scrollTo(0,0);$('h1')?.focus({preventScroll:true})}
 const human=c=>faces[c.pic][3]?'Female':'Male'
 const ageMenu=()=>select('ages','Age group',['All age groups',...groups.map(g=>g.ages)],s.ageFilter,'sliders',-1)
 function head(c){
+ if(inRoom12(c))return roomHead12(c)
  return `${shiftBase(c)}
  <section class="patient" aria-label="Patient">${artwork}<div class="portrait"><img src="${art[c.pic]}" alt=""></div>
  <div class="bio"><h2>${esc(c.name)}</h2><div class="meta"><span>DOB ${displayDate(c.dob)}</span><b></b>${human(c)}</div>
@@ -6473,6 +6871,7 @@ function head(c){
  ${c.plan.length>1?`<div class="steps steps${c.plan.length}" role="group" aria-label="Visit progress">${c.plan.map((p,j)=>`<button data-step="${p}" ${p===c.phase?'aria-current="step"':''} class="${checked(c,p)?'passed':''}" ${j>c.checked.length?'disabled':''}><i>${checked(c,p)?icon('verify'):j+1}</i>${parts[p]}</button>`).join('')}</div>`:''}`
 }
 function progress(){
+ if(inRoom12(s.c)&&!checked(s.c))return turnProgress12(s.c)
  const c=s.c,qs=asked(c).filter(q=>!(c.phase===4&&requiresFiling(c)&&c.screens.find(t=>t.key==='full')?.qs.includes(q)||c.phase===4&&requiresFiling(c)&&q.id.startsWith('y4full_'))),done=checked(c)
  const n=done?scoreFor(c,qs):qs.filter(q=>answered(c,q.id)).length
  const verb=done?'correct':c.chat&&[0,3,4].includes(c.phase)?'complete':c.phase===0?'filed':'answered'
@@ -6498,14 +6897,14 @@ function finding(c,f,done){
  const inner=`<span class="what"><span class="speaker">${f.action?icon(f.speaker==='Observation'?'eye':'file'):''}${esc(f.speaker)}</span>${findingText(f)}</span>`
  if(c.retry&&!c.retry.includes(f.id))return '<div class="omitted">'+inner+'</div>'
  if(!done&&f.cat===8&&c.chat){
-  if(used)return `<div class="finding filed cat8">${inner}${tag(8)}</div>`
+  if(used)return `<div class="finding filed cat8"><span class="what"><span class="speaker">${esc(f.speaker)} <span class="filed12">· Recorded</span></span>${findingText(f)}</span></div>`
   return `<button type="button" data-finding="${f.id}" class="finding observe9">${inner}<span>${icon('clip')}Record observation</span></button>`
  }
  if(done){
   const right=f.cat===x&&validEntry(c,{id:f.id,correct:f.cat})
   return `<div class="finding corrected">${inner}<span class="mark ${right?'':'wrong'}">${icon(right?'check':'cross')}${right?'Correct':f.cat===x?'Check entry':'Filed under '+categories[x]}</span>${tag(f.cat)}</div>`
  }
- return `<button type="button" data-finding="${f.id}" class="${cls}" aria-pressed="${active===f.id}" aria-label="${esc(f.speaker+' · '+f.text+' '+(used?categories[x]:'Choose category'))}">${inner}${used?tag(x):''}<span class="more">${icon(used?'verify':'plus')}</span></button>`
+ return `<button type="button" data-finding="${f.id}" class="${cls}" aria-pressed="${active===f.id}" aria-label="${esc(f.speaker+' · '+f.text+' '+(used?categories[x]+' · Edit':'Chart response'))}">${inner}${used?tag(x):''}${c.chat?(used?'':'<span class="recordCTA12">'+icon('clip')+'Chart response</span>'):'<span class="more">'+icon(used?'verify':'plus')+'</span>'}</button>`
 }
 function lines(c){
  return c.talk.map(ex=>`<div class="exchange"><div class="ask"><b>${icon('chat')}You</b> “${esc(ex.ask)}”</div>${ex.lines.map(f=>finding(c,f,checked(c))).join('')}</div>`).join('')
@@ -7550,7 +7949,7 @@ function ehrContent(c){
  if(chartTab==='patient')content=box('Registration',pairRow('Patient',c.name)+pairRow('Record number',ident)+pairRow('Date of birth',displayDate(c.dob))+pairRow('Sex',human(c))+pairRow('SSN · simulated',r.ssn)+pairRow('Phone',r.tel)+pairRow('City',r.residence)+(c.parent?pairRow(c.parent,r.subscriber):'')+pairRow('Contact preference',r.contact||'Patient portal'))+
  box('Access & scheduling',pairRow('Intake note',r.social)+pairRow('Payment arrangement',r.plan))
  if(chartTab==='meds')content=box('Medications on file',onFile||'<p>No products on file</p>')+box('Allergies',pairRow('Reported',allergy))+box('Home use · patient report',report)+box('Reconciliation',c.medPlan&&answered(c,c.medPlan.id)?'<p>'+esc(result(c.medPlan,3))+'</p>':'<p>Review pending. No orders changed.</p>')
- if(chartTab==='notes')content=urgentRecord(c)+formPane11(c)+growthRecord(c)+(reached(0)&&c.observation?box('General appearance','<p><em>'+esc(c.observation)+'</em></p>'):'')+(notes[8]?box('Observed during interview',notes[8]):'')+(c.dialogue?[0,5,6,7,1,2,3,4]:[0,1,2,3,4]).map(i=>box(({5:'History of present illness (HPI)',6:c.ros?'Review of systems (ROS) · Interview':'Review of systems (ROS)',7:'Problem list · for clinician review'})[i]||categories[i],notes[i]||(i===6&&c.ros?.count===0&&c.ros.form.length?'<p>Completed on the intake form above.</p>':''))).join('')+pain
+ if(chartTab==='notes')content=urgentRecord(c)+formPane11(c)+growthRecord(c)+((reached(0)||!c.plan.includes(0)&&(reached(3)||reached(4)))&&c.observation?box('General appearance','<p><em>'+esc(c.observation)+'</em></p>'):'')+(notes[8]?box('Observed during interview',notes[8]):'')+(c.dialogue?[0,5,6,7,1,2,3,4]:[0,1,2,3,4]).map(i=>box(({5:'History of present illness (HPI)',6:c.ros?'Review of systems (ROS) · Interview':'Review of systems (ROS)',7:'Problem list · for clinician review'})[i]||categories[i],notes[i]||(i===6&&c.ros?.count===0&&c.ros.form.length?'<p>Completed on the intake form above.</p>':''))).join('')+pain
  if(chartTab==='screen')content=screenings.map(t=>box(t.name,t.key==='ob'?obRecord(c,t):qs(t.qs,4)+(t.lines.length&&answered(c,t.qs[0].id)?'<p>“'+esc(t.lines[0])+'”</p>':'')+(t.reply&&answered(c,t.qs.at(-1).id)?'<p>“'+esc(t.reply[1])+'”</p>':''))).join('')||box('Screenings','')
  if(chartTab==='vitals'){
   const data=reached(2)?vitalItems(c).map(q=>{
@@ -8225,10 +8624,10 @@ function sectionChoices(c,t){
  const id=t.lines[0].id
  const saved=answered(c,id)?c.answers[id]:-1
  const card=(i,headline,words='')=>`<button type="button" class="place9 cat${i}" data-category="${i}" aria-pressed="${saved===i}"><span class="tag9">${icon(catIcons[i])}${headline}${saved===i?icon('check'):''}</span>${words?'<span>'+words+'</span>':''}</button>`
- return `<div class="prompt9"><strong>Why did you ask?</strong><button class="link" type="button" data-entry8="compare">${icon('book')} HPI vs. ROS example</button></div>
+ return `<div class="prompt9"><strong>Choose a chart section</strong><button class="link" type="button" data-entry8="compare">${icon('book')} HPI vs. ROS example</button></div>
  <div class="places9">
- ${card(5,'HPI · Follow-up details','What happened with the main problem or how it changed.')}
- ${card(6,'ROS · Symptom check','A check for other symptoms, including ones they deny.')}
+ ${card(5,'HPI · Follow-up details','Details about the main concern or how it changed.')}
+ ${card(6,'ROS · Symptom check','Other symptoms checked, including those denied.')}
  ${card(0,'Chief complaint','Their opening reason for the visit.')}
  ${card(7,'Problem list','A separate issue they want checked.')}
  </div>
@@ -8238,7 +8637,7 @@ function sectionChoices(c,t){
 }
 function openFinding(c,t){
  draft8={id:t.lines[0].id,t}
- showSheet('Where does this go?',findingContext(c,t)+sectionChoices(c,t))
+ showSheet('Chart response',findingContext(c,t,false)+sectionChoices(c,t))
 }
 function entryOptions(c,t,cat){
  const f=t.lines[0],n=c.answers[f.id]===cat?c.entries?.[f.id]:null
@@ -8288,24 +8687,13 @@ function attempts8(c,q,who,review=false){
   if(c.voice){
     const response=q.phase===0?listeningReaction(c,q,v):''
     const cue=q.phase===0?conversationRepair(c,q,v,who):'Pauses briefly.'
-    return speak+(response?utter(c,who,response):'')+'<div class="pause8">'+(response?'':'<em>'+esc(cue)+'</em>')+'<span>Try another way to meet the goal</span></div>'
+    return speak+(response?utter(c,who,response):'')+'<div class="pause8">'+(response?'':'<em>'+esc(cue)+'</em>')+'<span>Choose another reply</span></div>'
   }
   const pause=['Pauses and looks at you.','Looks up, then glances at the door.','Takes a breath and waits.','Tilts their head and pauses.','Looks down at their hands.'][(v+j+c.n)%5]
   const redirects=who===c.parent?['Sorry, could you ask me that another way?','Can we go back a second? I lost track.','I’m not sure what you’re asking me.']:years(c)<13?['I don’t get it.','Could you say it again?','What do you mean?']:['Sorry, could you ask that a different way?','Could we take that one question at a time?','I’m not sure what you mean by that.','Hang on, I think I’m getting a little lost.']
   const verbal=(c.n+v+j)%2&&who&&[given(c),c.parent].includes(who)&&!c.facePractice&&!c.pain?.observe?.includes('device')&&(who===c.parent||years(c)>=7)
   return speak+(verbal?utter(c,who,redirects[(c.pic+v+j)%redirects.length]):'')+'<div class="pause8">'+(verbal?'':'<em>'+pause+'</em>')+'<span>Try another reply</span></div>'
  }).join('')
-}
-function replyOptions(c,q,who,focusable){
- if(!q)return ''
- const tries=c.replies?.[q.id]||[]
- if(isTyping(c,q))return ''
- const topic=q.phase===0&&c.intake9?c.talk.find(e=>'y0'+e.lines[0].id===q.id):null
- const intro=topic?topicLead(c,topic):q.phase===3&&q.id.endsWith('_0')?medicationLead(c,q.id.slice(2,-2)):''
- const choices=q.options.map((v,i)=>`<button class="reply8" data-say="${q.id}" data-index="${i}" type="button" ${tries.includes(i)?'disabled':''}><span>${String.fromCharCode(65+i)}</span><span>${esc(v)}</span></button>`).join('')
- return `<div class="ask7 composer8"><div class="cue8"><div>${icon('chat')}<h3>${esc(q.title)}</h3></div>${focusable&&!tries.length?'<button class="link" type="button" data-turn="switch">'+icon('shuffle')+'Switch topic</button>':''}</div>
- ${intro?'<div class="bridge9">“'+esc(intro.replace(/,$/,'…'))+'”</div>':''}<div class="responses8" role="group" aria-label="Choose your reply">${choices}</div>
- <small class="scoreRule8">Your first choice counts toward your score.</small></div>`
 }
 function interviewPending(c){
  const pending=promptsLeft(c)
@@ -8322,31 +8710,6 @@ function caseExchange(c,e,review=false,context=false){
  const scene=isTyping(c,q)?'':(e.motion?observation(e.motion):'')+(e.echo?utter(c,e.echo.speaker,e.echo.words):'')+(e.youngReply?utter(c,given(c),e.youngReply):'')+(e.childCue?observation(e.childCue):'')+(e.hesitation?utter(c,f.speaker,e.hesitation)+utter(c,'You',e.support):'')
  const reflection=review&&c.voice&&f.cat===8?'<div class="listening10"><b>Listening</b> · '+esc(listeningNote10[c.voice.lead])+'</div>':''
  return `<div class="turn7">${words}${scene?'<div class="exchange10">'+scene+'</div>':''}${body}${reflection}</div>`
-}
-function historyLink(c,n){
- if(!n)return ''
- return `<div class="streamNav8"><span>${n} ${n===1?'exchange':'exchanges'}</span><button type="button" class="link" data-turn="latest">Latest ${icon('down')}</button></div>`
-}
-function liveInterview(c){
- const done=checked(c),all=inOrder(c),pending=interviewPending(c)
- const old=c.retry?all.filter(t=>!assignedFor(c,t.lines[0].id)&&!assignedFor(c,'y0'+t.lines[0].id)):[]
- const shown=all.filter(t=>!old.includes(t)&&(done||c.spoken[0].includes(t.lines[0].id)||answered(c,t.lines[0].id)))
- const current=c.interviewNow&&shown.find(e=>e.lines[0].id===c.interviewNow)
- const last=current||shown.at(-1)
- const earlier=shown.filter(t=>t!==last)
- const latest=last?caseExchange(c,last,done):''
- const context=old.length?'<div class="divider8">Visit context</div>'+old.map(t=>caseExchange(c,t,false,true)).join('')+'<div class="divider8">Your retry</div>':''
- let next=''
- if(!current&&!done&&!(typing8?.c===c&&typing8.id!==pending?.q?.id)){
-   if(pending){
-     const {t,q,key,switchable}=pending
-     const f=t.lines[0],who=t.echo?.speaker||(f.action?years(c)<6?c.parent:given(c):f.speaker)
-     next=q?attempts8(c,q,who)+replyOptions(c,q,who,switchable):`<button type="button" class="askChoice" data-turn="legacy:${key}">${esc(t.ask)}</button>`
-   }else next='<div class="wrap7">'+icon('verify')+'All findings filed. Review or submit the interview.</div>'
- }
- const opening=observation(c.observation,'On arrival')+intakePlan11(c)+historyLink(c,shown.length)
- return `<div class="interview live7 plain9"><section class="card transcript stream8">${dialogueHead(c,done?'Interview review':'Patient interview')}<div class="tip9"><span>${done?'Review the chart below.':'Select a reply to file it in the chart.'}</span><button type="button" class="link" data-entry8="compare">${icon('book')} HPI or ROS?</button></div>${opening}${context}${earlier.map(e=>caseExchange(c,e,done)).join('')}<div id="liveTurn">${latest}${next}</div></section>
- <aside class="card chart" aria-label="Intake chart">${filing(c)}</aside></div>`
 }
 function consultPending(c){
  const cards=consultCards(c),at=c.turn?.phase===c.phase?cards.find(t=>t.key===c.turn.key):null
@@ -8378,12 +8741,13 @@ function chartFields8(c,t,review){
 function displayCard(c,t,review=false,history=false){
  const n=review||history?t.script.length:saidSoFar(c,t),ready=n>=t.script.length
  const {screen,med}=t
- const tag=(med||t.plan)?'<button class="btn link" data-record="meds">'+icon('clip')+'View on file</button>':''
+ const tag=!history&&(med||t.plan)?'<button class="btn link" data-record="meds">'+icon('clip')+'View on file</button>':''
  const title=`<div class="turnTitle"><h3>${esc(t.title)}</h3>${tag}</div>`
  const busy=typing8?.c===c&&typing8.id.startsWith('y'+c.phase+t.key+'_')
  let below=''
  if(history){
-   const body=(med?.name?med.name+' · ':'')+t.qs.map(q=>labelValue(q,c.answers[q.id])).join(' · ')
+   const detail=t.qs.map(q=>labelValue(q,c.answers[q.id])).join(' · ')
+   const body=(med?.name?med.name+' · ':'')+(detail&&detail.length<=60?detail:'Saved')
    below=`<button class="past7" type="button" data-turn="edit:${t.key}">${icon('clip')}<span>${esc(body||'Entry saved')}</span><b>Edit</b></button>`
  }else if(ready&&!busy){
    const fields=chartFields8(c,t,review)
@@ -8392,51 +8756,242 @@ function displayCard(c,t,review=false,history=false){
  }
  return `<div class="turn7 cardTurn" id="${screen?'screen'+t.key:t.key}">${title}${showScript(c,t,n,review)}${below}</div>`
 }
+// The visit keeps one transcript. Controls for the current decision always follow it.
+function inRoom12(c){return !!c?.dialogue&&[0,3,4].includes(c.phase)}
+function roomHead12(c){
+ const d=c.shift&&!c.retry?c.shift:null
+ const kind=c.urgent?'Urgent care':c.ob?.dedicated?c.ob.prenatal?'Prenatal care':'Menstrual history':'Outpatient'
+ const job=c.retry?'Case review':d?'Day '+d.day+' · Patient '+d.index+' of '+d.limit:c.number?practiceCode(c.number):'Case '+num(c.n)
+ const choose=c.retry?'<button data-do="end" class="link">End review</button>':d?'':c.number?'<button class="link" data-do="setup">Choose case</button>':ageMenu()
+ const steps=c.plan.length>1?`<button type="button" class="phase12" aria-label="Visit steps, ${c.plan.indexOf(c.phase)+1} of ${c.plan.length}" data-room="steps" aria-haspopup="dialog"><span>Visit steps</span> <strong>${c.plan.indexOf(c.phase)+1}/${c.plan.length}</strong>${icon('down')}</button>`:''
+ return `<div class="visit12"><div class="tools12"><h1 tabindex="-1">${job}<span>${kind}</span></h1>
+ ${choose}${c.retry?'':`<button class="tutorialSwitch" data-do="teach" aria-pressed="${!!c.guided}">${icon('book')} ${c.guided?'Tutorial on':'Start tutorial'}</button>`}</div>
+ <section class="patient" aria-label="Patient">${artwork}<div class="photo12"><img src="${art[c.pic]}" alt=""></div>
+ <div class="bio12"><h2>${esc(c.name)}</h2><div><span>DOB ${displayDate(c.dob)}</span><span>${human(c)}</span><span>Visit ${displayDate(c.visit)}</span></div></div>${steps}</section></div>`
+}
+function stepMenu12(c){
+ const items=c.plan.map((p,j)=>{
+  const done=checked(c,p),current=c.phase===p
+  return `<button type="button" data-room="step" data-id="${p}" ${current?'aria-current="step"':''} ${j>c.checked.length?'disabled':''}>
+   <span>${done?icon('check'):j+1}</span><b>${parts[p]}</b><small>${current?'Current':done?'Review':j===c.checked.length?'Continue':'Upcoming'}</small></button>`
+ }).join('')
+ showSheet('Visit steps',`<div class="menu12">${items}</div>`)
+}
+function pendingList12(c){
+ if(c.phase===0)return promptsLeft(c).map(t=>{
+   const id=t.lines[0].id
+   return {key:id,label:speechFor(c,0,id)?.title||t.ask}
+ })
+ return pendingCards(c,consultCards(c)).map(t=>({key:t.key,label:t.med&&t.med.chart!=='No matching entry'&&t.med.group!=='none'?t.med.name:t.title}))
+}
+function subjects12(c){
+ const current=c.phase===0?interviewPending(c):consultPending(c)
+ if(!current||!current.switchable||typing8?.c===c||checked(c))return
+ const rows=pendingList12(c)
+ showSheet('Choose a topic',`<div class="menu12">${rows.map((t,i)=>`<button type="button" data-room="pick" data-id="${esc(t.key)}" ${current.key===t.key?'aria-current="true"':''}><span>${icon('chat')}</span><b>${esc(t.label)}</b>${current.key===t.key?'<small>Current</small>':''}</button>`).join('')}</div>`)
+}
+function roomAction12(b){
+ const c=s.c,{room,id}=b.dataset
+ if(room==='steps')return stepMenu12(c)
+ if(room==='step'){panel.close();return goStep(Number(id))}
+ if(room==='subjects')return subjects12(c)
+ if(room==='pick'){
+  if(!pendingList12(c).some(t=>t.key===id))return
+  panel.close();c.nextSubject=id;return goDialogue()
+ }
+ const box=$('.thread12')
+ if(!box)return
+ if(room==='latest'||room==='start'){
+  box.scrollTop=room==='latest'?box.scrollHeight:0
+  scrollState12(box)
+  box.focus({preventScroll:true})
+  if(box.getBoundingClientRect().top<0)box.closest('.stream8').scrollIntoView({block:'start'})
+ }
+ if(room==='miss'){
+  const targets=[...box.querySelectorAll('.miss8,.corrected .wrong,.formarea .wrong')].filter(x=>x.getClientRects().length)
+  const next=targets.find(el=>el.getBoundingClientRect().top>box.getBoundingClientRect().top+35)||targets[0]
+  if(next){const part=next.closest('.finding,.frow,.miss8')||next;box.scrollTop+=part.getBoundingClientRect().top-box.getBoundingClientRect().top-20;box.focus({preventScroll:true})}
+ }
+}
+function turnProgress12(c){
+ if(checked(c))return ''
+ const isInterview=c.phase===0
+ let total,done
+ if(isInterview){
+  const items=c.talk.map(t=>t.lines[0].id).filter(id=>assignedFor(c,id)||assignedFor(c,'y0'+id))
+  total=items.length
+  done=items.filter(id=>(!assignedFor(c,id)||answered(c,id))&&(!assignedFor(c,'y0'+id)||!speechFor(c,0,id)||answered(c,'y0'+id)||c.exempt?.includes('y0'+id))).length
+ }else{
+  const items=consultCards(c)
+  total=items.length;done=items.filter(t=>c.spoken[c.phase].includes(t.key)&&cardReady(c,t)).length
+ }
+ return `<span class="meter12" aria-hidden="true"><i style="width:${Math.round(done*100/Math.max(1,total))}%"></i></span><span>${done} of ${total} ${isInterview?'filed':'saved'}</span>`
+}
+function hasArrival12(c){return c.phase===0||!c.plan.includes(0)&&c.phase===c.plan.find(p=>p===3||p===4)}
+function chatHeader12(c,title){
+ return `<div class="section liveTitle"><h2 id="activity" tabindex="-1">${title}</h2>
+ <div class="progress" aria-live="polite">${checked(c)?progress():turnProgress12(c)}</div>
+ <div class="jump12" hidden><button type="button" class="link" data-room="start" title="Go to the start of the conversation" >${icon('down')}${hasArrival12(c)?'Arrival':'First message'}</button>
+ <button type="button" class="link" data-room="latest" title="Go to the latest message">Latest ${icon('down')}</button><button type="button" class="link" data-room="miss" hidden>Next error</button></div></div>`
+}
+function entryScene12(c){
+ const r=c.ros,forms=r?.form?.length||0
+ const count=r?.count&&c.phase===0?c.talk.filter(t=>t.check11&&!c.spoken[0].includes(t.lines[0].id)&&!answered(c,t.lines[0].id)).length:0
+ const plan=!r||c.phase!==0?'':`<div class="plan12">${icon('clip')}<span>${r.broad?'Baseline':'Focused'} ROS${forms?' · '+forms+' on file':''}${r.count?count?' · '+count+' to ask':' · Asked':''}</span>${forms?'<button class="link" type="button" data-record="notes">View form</button>':''}</div>`
+ const start=hasArrival12(c)
+ const description=start&&c.observation?`<section class="arrival12"><div><b>${icon('eye')}On arrival</b>${plan}</div><em>${esc(c.observation)}</em></section>`:''
+ let room=''
+ if(c.phase===4)room=years(c)<12?'A parent stays with the child.':years(c)<18?'The parent steps out. The clinician has explained privacy and its safety limits to the teen.':'The door closes for a private conversation.'
+ else if(c.phase===3&&!start)room=c.parent?'You turn back to the family to ask about pain and review the home medication list.':'You turn back to '+given(c)+' to ask about pain and review the home medication list.'
+ return description+(room?`<div class="aside12">${icon('eye')}<em>${esc(room)}</em></div>`:'')
+}
+function transcript12(c,body,ready,positioned){
+ const reviewing=checked(c)
+ return `<div class="thread12${reviewing?' read12':''}${ready?' filing12':''}${positioned?' open12':''}" tabindex="0" role="region" aria-label="Conversation history"><div class="log12">${entryScene12(c)}${body}</div></div>`
+}
+function replyOptions(c,q,who,focusable){
+ if(!q||isTyping(c,q))return ''
+ const tries=c.replies?.[q.id]||[]
+ const topic=q.phase===0&&c.intake9?c.talk.find(e=>'y0'+e.lines[0].id===q.id):null
+ const intro=topic?topicLead(c,topic):q.phase===3&&q.id.endsWith('_0')?medicationLead(c,q.id.slice(2,-2)):''
+ const choices=q.options.map((v,i)=>{
+   const k=String.fromCharCode(65+i)
+   return `<button class="reply8" data-say="${q.id}" data-index="${i}" aria-keyshortcuts="${k}" type="button" ${tries.includes(i)?'disabled':''}><span>${k}</span><span>${esc(v)}</span></button>`
+ }).join('')
+ const first=!c.spoken[c.phase]?.length&&!tries.length&&!c.turn
+ return `<div class="ask7 composer8"><div class="stepHelper12"></div><div class="cue8"><div>${icon('chat')}<h3>${esc(q.title)}</h3></div>${focusable&&!tries.length?'<button class="link" aria-haspopup="dialog" type="button" data-room="subjects">Switch topic '+icon('down')+'</button>':''}</div>
+ ${intro?'<div class="bridge9">“'+esc(intro.replace(/,$/,'…'))+'”</div>':''}<div class="responses8" role="group" aria-label="Choose your reply">${choices}</div>
+ ${first?'<small class="rule12">Choose a reply<span> or press A–F</span>. Your first choice counts.</small>':''}</div>`
+}
+function liveInterview(c){
+ const done=checked(c),all=inOrder(c),pending=interviewPending(c)
+ const old=c.retry?all.filter(t=>!assignedFor(c,t.lines[0].id)&&!assignedFor(c,'y0'+t.lines[0].id)):[]
+ const shown=all.filter(t=>!old.includes(t)&&(done||c.spoken[0].includes(t.lines[0].id)||answered(c,t.lines[0].id)))
+ const current=c.interviewNow&&shown.find(e=>e.lines[0].id===c.interviewNow)
+ const last=current||shown.at(-1)
+ const context=old.length?'<div class="divider8">Visit context</div>'+old.map(t=>caseExchange(c,t,false,true)).join('')+'<div class="divider8">Your retry</div>':''
+ let next='',mistakes=''
+ if(!current&&!done&&!(typing8?.c===c&&typing8.id!==pending?.q?.id)){
+   if(pending){
+     const {t,q,key,switchable}=pending
+     const f=t.lines[0],who=t.echo?.speaker||(f.action?years(c)<6?c.parent:given(c):f.speaker)
+     if(q)mistakes=attempts8(c,q,who)
+     next=q?replyOptions(c,q,who,switchable):`<button type="button" class="askChoice" data-turn="legacy:${key}">${esc(t.ask)}</button>`
+   }
+ }
+ const body=context+shown.filter(t=>t!==last).map(e=>caseExchange(c,e,done)).join('')+`<div id="liveTurn">${last?caseExchange(c,last,done):''}${mistakes}</div>`
+ const thread=transcript12(c,body,!!current,!!(shown.length||mistakes))
+ return `<div class="interview live7 plain9"><section class="card transcript stream8 roomStream12">
+ ${chatHeader12(c,done?'Interview review':'Patient interview')}${thread}${next}</section>
+ <aside class="card chart" aria-label="Intake chart">${filing(c)}</aside></div>`
+}
+
+
 function consultation(c){
  const pain=c.phase===3,done=checked(c)
  const {cards,at,pending,t,n,q,switchable}=consultPending(c)
  const sequence=c.spoken[c.phase]
  const prior=cards.filter(t=>t!==at&&sequence.includes(t.key)).sort((a,b)=>sequence.indexOf(a.key)-sequence.indexOf(b.key))
  const title=pain?'Pain & medications':'Screening'
- const note=years(c)<12?'A parent is present for the conversation.':years(c)<18?'The parent steps out. The clinician has reviewed privacy and its safety limits with the teen.':'The door closes for a private conversation.'
- let current=''
- if(done)current=[...prior,...cards.filter(t=>!prior.includes(t))].map(t=>displayCard(c,t,true)).join('')
- else{
-  if(at)current=displayCard(c,at)
-  if(!at&&t?.plan)current='<button class="askChoice" type="button" data-turn="plan">'+icon('clip')+'Review the home medication list</button>'
-  else if(t&&n<t.script.length&&!(typing8?.c===c&&typing8.id!==q?.id)){
-   const who=t.script[n][2]
-   if(!at&&t.med)current+='<div class="turnTitle"><h3>'+esc(t.title)+'</h3><button class="btn link" data-record="meds">'+icon('clip')+'View on file</button></div>'
-   if(q)current+=attempts8(c,q,who)+replyOptions(c,q,who,switchable)
-   else current+=`<button class="askChoice" type="button" data-turn="legacy:${t.key}">${esc(t.script[n][0])}</button>`
+ let next='',history='',ready=false
+ if(done){
+  history=[...prior,...cards.filter(t=>!prior.includes(t))].map(t=>displayCard(c,t,true)).join('')
+ }else{
+  history=prior.map(t=>displayCard(c,t,false,true)).join('')
+  if(t){
+   const script=at?showScript(c,t,n):''
+   const busy=typing8?.c===c
+   const hasList=t.med||t.plan
+   const label=t.med?.chart==='No matching entry'?'Additional products':t.title
+   const lookup=hasList?'<button class="link" type="button" data-record="meds">'+icon('clip')+'On file</button>':''
+   const note=`<div class="turnTitle"><h3>${esc(label)}</h3>${lookup}</div>`
+   let tried=''
+   if(!at&&t.plan)next='<button class="askChoice" type="button" data-turn="plan">'+icon('clip')+'Review the home medication list</button>'
+   else if(n<t.script.length&&(!busy||typing8.id===q?.id)){
+    const who=t.script[n][2]
+    if(q)tried=attempts8(c,q,who)
+    next=q?replyOptions(c,q,who,switchable):`<button class="askChoice" type="button" data-turn="legacy:${t.key}">${esc(t.script[n][0])}</button>`
+   }
+   if(at&&n>=t.script.length&&!busy){
+    ready=true
+    const fields=chartFields8(c,t,false)
+    const save=t.key==='ob'&&obSignNeeded(c)?signButton('ob',c):t.key==='phq'&&requiresFiling(c)?'<button type="button" class="primary save7" data-do="brief">Save PHQ-2</button>':`<button class="primary save7" data-turn="save">${icon('clip')}${fields?'Save entry':'Continue'}</button>`
+    next=`<section class="record12">${note}${fields?'<div class="formarea">'+fields+'</div>':''}${save}</section>`
+   }
+   const visibleTitle=!ready&&(t.med||t.screen||at&&t.pain)?note:''
+   history+=`<div class="turn7 cardTurn" id="${t.screen?'screen'+t.key:t.key}">${visibleTitle}${script}${tried}</div>`
   }
-  if(!t)current='<div class="wrap7">'+icon('verify')+'All entries saved. Review or submit this section.</div>'
  }
  const footer=done||(!pending.length&&!at)?actions(c):pauseControls(c)
- const room=pain?'':observation(note,'In the room')
- const history=done?'':historyLink(c,prior.length)+prior.map(t=>displayCard(c,t,false,true)).join('')
- return `<section class="card activity dialogue7 stream8">${dialogueHead(c,title+(done?' · Review':''))}${room}${history}<div id="consultNow">${current}</div>${footer}</section>`
+ const thread=transcript12(c,history,ready,!!(prior.length||at||c.replies?.[q?.id]?.length))
+ return `<section class="card activity dialogue7 stream8 roomStream12">${chatHeader12(c,title+(done?' · Review':''))}<div id="consultNow">${thread}${next}</div>${footer}</section>`
+}
+
+// Keep the transcript open during charting. Only a new exchange moves the reading position.
+function scrollState12(box){
+ const row=$('.jump12')
+ if(!row||!box)return
+ const overflow=box.scrollHeight-box.clientHeight>4
+ box.classList.toggle('above12',overflow&&box.scrollTop>7)
+ row.hidden=!overflow
+ if(!overflow)return
+ row.querySelector('[data-room="start"]').disabled=box.scrollTop<4
+ row.querySelector('[data-room="latest"]').disabled=box.scrollTop+box.clientHeight>box.scrollHeight-4
+ row.querySelector('[data-room="miss"]').hidden=!box.classList.contains('read12')||!box.querySelector('.miss8,.corrected .wrong,.formarea .wrong')
+}
+let roomResize12=null,roomTurn12=null
+function syncRoom12(previous=null){
+ roomResize12?.disconnect()
+ const box=$('.thread12')
+ if(!box){roomTurn12=null;return}
+ const c=s.c,p=c.phase
+ const reading=checked(c)
+ const token=[c.n,c.number,p,reading,c.spoken?.[p]?.length,c.interviewNow,c.turn?.key,c.dialHistory?.[c.turn?.key],typing8?.id,Object.values(c.replies||{}).reduce((a,v)=>a+v.length,0)].join('/')
+ const same=previous&&roomTurn12===token
+ roomTurn12=token
+ const pinned=!same?!reading:previous.pinned
+ box.scrollTop=pinned?box.scrollHeight:same?previous.top:0
+ scrollState12(box)
+ let follow=pinned
+ box.addEventListener('scroll',()=>{
+  follow=box.scrollTop+box.clientHeight>=box.scrollHeight-5
+  scrollState12(box)
+ },{passive:true})
+ if(typeof ResizeObserver!=='undefined'){
+   roomResize12=new ResizeObserver(()=>{
+    if(!box.isConnected)return
+    if(follow)box.scrollTop=box.scrollHeight
+    scrollState12(box)
+   })
+   roomResize12.observe(box);roomResize12.observe(box.firstElementChild)
+ }
 }
 function moveToExchange(){
- const area=$('#liveTurn')||$('#consultNow')
- if(!area||panel.open)return
- const ready=area.querySelector('.reply8:enabled')
- const item=area.querySelector('.waiting8')||area.querySelector('button.finding:not(.filed)')||ready||area.querySelector('.formarea,.save7,.askChoice,.wrap7')||$('[data-do="check"]')
+ const box=$('.thread12')
+ if(!box||panel.open)return
+ box.scrollTop=box.scrollHeight
+ scrollState12(box)
+ const item=$('.thread12 .waiting8')||$('#liveTurn button.finding:not(.filed)')||$('.composer8 .reply8:enabled')||$('.roomStream12 .formarea,.roomStream12 .save7,.roomStream12 .askChoice')||$('[data-do="check"]')
  if(!item)return
- const form=item.matches('.formarea')
- const target=ready?ready.closest('.composer8'):item
- const rect=target.getBoundingClientRect()
- const pad=form?Math.min(265,innerHeight*.33):ready?Math.max(38,Math.min(innerHeight-rect.height-68,220)):140
- if(rect.bottom>innerHeight-32||rect.top<25){
-   if(!form&&!ready&&rect.height<innerHeight/2)item.scrollIntoView({block:'center'})
-   else window.scrollBy(0,rect.top-pad)
- }
+ const composer=item.closest('.composer8')
+ const target=composer||item.closest('.record12')||item
+ const r=target.getBoundingClientRect()
+ const form=target.classList.contains('record12')
+ const margin=Math.min(innerHeight*.33,220)
  if(!item.classList.contains('waiting8')){
-   if(!item.matches('button'))item.tabIndex=-1
-   item.focus({preventScroll:true})
+  // Reveal the decision and enough of the exchange to read the reply above it.
+  if(r.top<(composer||form?Math.min(margin,100):20)||r.bottom>innerHeight-16||form){
+    const y=form?margin:Math.max(16,Math.min(margin,innerHeight-r.height-26))
+    const delta=form&&r.top>=40&&r.bottom<innerHeight?0:r.top-y
+    if(Math.abs(delta)>6)window.scrollBy({top:delta,behavior:'instant'})
+  }
+  if(!item.matches('button'))item.tabIndex=-1
+  item.focus({preventScroll:true})
  }
  liveCoach()
 }
+
+
 function goDialogue(){
  active='';save();render();moveToExchange()
 }
@@ -8541,13 +9096,13 @@ function guideTarget(c){
  const step=(q,text)=>[typeof q==='string'?firstVisible(q):q,text]
  if(checked(c))return step('[data-do="next"]',over(c)?'Review the visit in the EHR or continue when ready.':'Review your entries, then continue to the next part of the visit.')
  if(firstVisible('.waiting8'))return [null,'']
- if(!active&&firstVisible('.composer8'))return step('.composer8','Select one of the six replies to continue.')
+ if(!active&&firstVisible('.composer8'))return step(innerWidth<600?'.composer8 .cue8':'.composer8',innerWidth<600?'Read the goal and tap the reply you would say next.':'Choose what to say next. Select a reply or press its letter.')
  if(c.phase===0){
   if(active)return step(panel.open?'dialog .filing':'.chart .filing','Choose a chart section to file this response.')
   if(c.dialogue){
    const next=firstVisible('#liveTurn button.finding:not(.filed)')
-   if(next)return step(next,'Select the reply or observation to chart it.')
-   if($('#liveTurn .askChoice'))return step('#liveTurn .askChoice','Select the line to continue.')
+   if(next)return step(next,'Select the new finding to record it in the chart.')
+   if($('.roomStream12 .askChoice'))return step('.roomStream12 .askChoice','Select the line to continue.')
   }else{
    const next=firstVisible('[data-finding]:not(.filed)')
    if(next)return step(next,'Select a reply or observation to chart it.')
@@ -8614,24 +9169,26 @@ function drawCoach(){
   guideNode.setAttribute('aria-label','Tutorial')
   guideNode.setAttribute('aria-live','polite')
  }
- const host=panel.open?panel:document.body
+ const helper=!panel.open&&(innerWidth<1100||innerHeight<620)&&target.closest('.composer8')?.querySelector('.stepHelper12')
+ const host=panel.open?panel:helper||document.body
  if(guideNode.parentElement!==host)host.appendChild(guideNode)
  const r=target.getBoundingClientRect(),W=innerWidth,H=innerHeight
  const off=r.top>=H-22||r.bottom<=15||r.right<1||r.left>=W
- const small=guideMin||off||W<600&&r.height>H*.66
+ const small=guideMin||!helper&&(off||W<600&&r.height>H*.66)
  const index=Math.max(1,c.plan.indexOf(c.phase)+1)
  const label=(c.plan.length>1?index+' / '+c.plan.length+' · ':'')+parts[c.phase]
- target.classList.toggle('tourTarget',!small)
- const html=small?`<button type="button" data-coach="locate">${icon('book')} ${off?'Show next step':'Show tutorial'}</button>`:`<div class="guideLine">${icon('book')}<strong>${label}</strong><button type="button" aria-label="Minimize tutorial" data-coach="min">−</button><button type="button" aria-label="End tutorial" data-do="teach">${icon('close')}</button></div><p>${help}</p>`
+ target.classList.toggle('tourTarget',!small&&!helper)
+ const html=small?`<button type="button" data-coach="locate">${icon('book')} ${off&&!helper?'Show next step':'Show tutorial'}</button>`:`<div class="guideLine">${icon('book')}<strong>${label}</strong><button type="button" aria-label="Minimize tutorial" data-coach="min">−</button><button type="button" aria-label="End tutorial" data-do="teach">${icon('close')}</button></div><p>${help}</p>`
  if(guideNode.html7!==html){guideNode.innerHTML=html;guideNode.html7=html}
  guideNode.className=small?'small':''
+ if(helper){guideNode.dataset.side='';guideNode.style.cssText='';return}
  const w=guideNode.offsetWidth,h=guideNode.offsetHeight,margin=16
  let x=r.left+r.width/2-w/2,y=r.bottom+margin,side='top'
  const canAbove=r.top>h+margin+8
  const ehr=firstVisible('#ehrScreen')?.getBoundingClientRect()
  const work=app.getBoundingClientRect()
  const free=ehr&&ehr.left>=work.right-1&&ehr.bottom+h+36<H&&ehr.width>w
- if(small){x=15;y=H-h-18;side=''}
+ if(small){x=15;y=target.closest('.roomStream12')&&r.bottom>H-h-26&&r.top<H?12:H-h-18;side=''}
  else if(!panel.open&&free){
   const middle=r.top+r.height/2
   x=ehr.left+5
@@ -8664,6 +9221,8 @@ panel.addEventListener('close',liveCoach)
 
 
 function render(scroll=false){
+ const box=$('.thread12')
+ const oldRoom=box&&!scroll?{top:box.scrollTop,pinned:box.scrollTop+box.clientHeight>=box.scrollHeight-4}:null
  stopBreath()
  $$('nav button').forEach(b=>{if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})
  $$('[data-unit]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.unit===s.unit)))
@@ -8674,6 +9233,7 @@ function render(scroll=false){
  updateTablet()
  if(!canSave)app.insertAdjacentHTML('afterbegin','<p class="hint">Storage unavailable. Keep this tab open to preserve your progress.</p>')
  if(scroll)jump()
+ syncRoom12(oldRoom)
  liveCoach()
 }
 function navigate(dest){
@@ -8828,6 +9388,7 @@ document.addEventListener('click',e=>{
  else if(d.step!==undefined)goStep(Number(d.step))
  else if(d.topic!==undefined){guidePage=Number(d.topic);render()}
  else if(d.month!==undefined)moveCalendar(Number(d.month),d.cal)
+ else if(d.room)roomAction12(b)
  else if(d.say)speak8(d.say,Number(d.index))
  else if(d.entry8)entryAction(d.entry8,d.value)
  else if(d.turn!==undefined)nextExchange(d.turn)
@@ -8859,6 +9420,11 @@ app.addEventListener('change',e=>{
 document.addEventListener('keydown',e=>{
  if(page!=='sim'||(panel.open&&!panel.querySelector('.popup'))||e.ctrlKey||e.metaKey||e.altKey||e.repeat||e.target.matches('select,input,textarea'))return
  const c=s.c,key=e.key.toLowerCase()
+ if(!panel.open&&inRoom12(c)&&!checked(c)&&!active&&!largeTablet&&!e.target.closest('[contenteditable=true]')&&/^[a-f]$/.test(key)){
+   const choice=$('.composer8 [data-index="'+(key.charCodeAt(0)-97)+'"]:enabled')
+   if(choice){e.preventDefault();choice.click()}
+   return
+ }
  if(!checked(c)&&c.phase===0&&active&&/^[1-8]$/.test(key)){
     e.preventDefault();classify(Number(key)-1)
  }else if(key==='escape'&&active&&!panel.open){active='';updateChart();liveCoach()}
