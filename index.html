@@ -1371,7 +1371,7 @@ button.painDot.err{background:#b83d29;box-shadow:0 0 0 2px #bf3d2a}
 .reportRow{font-size:.96rem;line-height:1.4}
 @keyframes enter7{from{opacity:.45;transform:translateY(4px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:no-preference){
- #liveTurn .from7,#consultNow .line7:last-of-type,.ask7 .askChoice,.verbal7{animation:enter7 .18s ease-out}
+ .ask7 .askChoice{animation:enter7 .18s ease-out}
 }
 .tourTarget{outline:2px solid #158d80!important;outline-offset:4px;box-shadow:0 0 0 6px #3eaea21c!important;border-radius:10px;scroll-margin:110px}
 #tour7{z-index:55;position:fixed;box-sizing:border-box;width:min(295px,calc(100vw - 20px));background:#12364c;color:white;box-shadow:0 7px 22px #0f30482e;border-radius:13px;padding:9px 12px 12px;font-size:.92rem;text-align:left;line-height:1.38;pointer-events:none}
@@ -1463,14 +1463,6 @@ button.painDot.err{background:#b83d29;box-shadow:0 0 0 2px #bf3d2a}
 .stream8 .past7{margin:13px 0 10px 45px;width:calc(100% - 45px);white-space:normal;font-size:.87rem;gap:10px;border:1px solid #dbe6e8;background:#fff;color:#284b5c;font-weight:540;padding:10px 12px}
 .past7 span{flex:1;min-width:0;white-space:normal;overflow-wrap:anywhere}
 .past7 b{font-size:.8rem;color:#036655}
-.stream8 .waiting8>div:last-child{display:flex;align-items:center;padding:15px 19px;gap:5px;min-height:44px}
-.waiting8 span{border-radius:50%;width:7px;height:7px;background:#617d92;animation:talk8 .84s ease-in-out infinite}
-.waiting8 span:nth-child(2){animation-delay:.11s}
-.waiting8 span:nth-child(3){animation-delay:.22s}
-.arrived8{animation:arrive8 .2s ease-out}
-@keyframes talk8{0%,64%,100%{transform:translateY(1px);opacity:.46}28%{transform:translateY(-4px);opacity:1}}
-@keyframes arrive8{from{transform:translateY(5px);opacity:.25}to{transform:translateY(0);opacity:1}}
-@media(prefers-reduced-motion:reduce){.arrived8,.waiting8 span{animation:none}}
 @container messages (max-width:535px){
  .responses8{grid-template-columns:minmax(0,1fr);gap:7px}
  .reply8{min-height:47px;padding:9px 11px;align-items:center;font-size:.92rem;border-radius:11px}
@@ -1653,15 +1645,6 @@ body:has(.roomStream12) .bar{--nav:64px}
 .visit12 .tutorialSwitch{margin-left:auto;padding:4px;border:0;background:none}
 .visit12 .tutorialSwitch[aria-pressed=true]{background:#d9f1eb;color:#00645b;padding-inline:10px}
 .visit12 .tutorialSwitch .ic{width:17px}
-.visit12 .patient{margin:0;min-height:0;display:flex;align-items:center;gap:16px;background:linear-gradient(105deg,#d6f3eb,#eaf9f5);border:1px solid #c9e9e0;border-radius:16px;padding:12px 18px 12px 14px}
-.visit12 .art{opacity:.68}.visit12 .trace{width:30%;right:17%;opacity:.29}.visit12 .trace svg{max-height:100%}
-.visit12 .photo12{width:70px;height:74px;flex-shrink:0;overflow:hidden;background:#f8fffc;border-radius:12px;box-shadow:0 0 0 1px #0a745d14}
-.photo12 img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 15%}
-.bio12{min-width:0;flex:1}
-.bio12 h2{font-size:1.48rem;color:#064e46;font-weight:755;margin:0 0 5px;overflow-wrap:anywhere;letter-spacing:-.037em}
-.bio12>div{display:flex;flex-wrap:wrap;align-items:center;font-size:.856rem;line-height:1.55;gap:1px 0;color:#2f5260;font-weight:540}
-.bio12 span{white-space:nowrap}
-.bio12 span+span:before{content:"·";display:inline-block;margin:0 7px;color:#56777d}
 .phase12{margin-left:auto;display:flex;align-items:center;gap:7px;min-height:38px;background:#ffffffef;border-radius:9px;padding:6px 11px;font-size:.84rem;color:#174d4e;flex-shrink:0;border:1px solid #aed6cb}
 .phase12 .ic{width:16px;height:16px}
 .phase12:hover{border-color:#007466}
@@ -1687,14 +1670,7 @@ body:has(.roomStream12) .bar{--nav:64px}
 .jump12 button.link:disabled{color:#758893}
 .jump12 [data-room="start"] svg{transform:rotate(180deg)}
 .jump12 .ic{width:14px;height:14px}
-.thread12{scrollbar-width:thin;scrollbar-color:#b9cfd3 transparent;overflow:auto;overflow-x:hidden;scroll-padding:12px 0;padding:0;min-height:0;max-height:none;overflow-anchor:none;position:relative;outline-offset:-3px;isolation:isolate}
-.thread12.open12{max-height:clamp(242px,calc(100dvh - 610px),385px)}
-.thread12.open12.filing12{max-height:clamp(345px,calc(100dvh - 406px),552px)}
-.thread12.read12{max-height:clamp(360px,calc(100dvh - 400px),670px)}
-.thread12:focus-visible{outline:2px solid #128176}
 .log12{display:flow-root;padding:17px var(--px) 18px;overflow-wrap:anywhere}
-.log12>:first-child{margin-top:0!important}
-.log12>:last-child{margin-bottom:0!important}
 .arrival12{margin:0;color:#2a4758;font-size:.973rem;line-height:1.6}
 .arrival12>div,.arrival12 b,.plan12,.aside12,.log12 .observed{display:flex;align-items:center;gap:7px}
 .arrival12>div{justify-content:space-between;flex-wrap:wrap;gap:5px 16px}
@@ -1780,13 +1756,6 @@ body:has(.roomStream12) .bar{--nav:64px}
 .sheet9 .context9{line-height:1.46;font-size:.925rem}
 @container visit (max-width:660px){
  .tools12 h1 span,.visit12 .trace{display:none}
- .visit12 .bio12{flex:1}
- .visit12 .bio12 h2{font-size:1.27rem}
- .visit12 .bio12>div{font-size:.82rem}
- .visit12 .bio12 span:last-child{width:100%}
- .bio12 span:last-child:before{display:none}
- .visit12 .photo12{width:62px;height:69px}
- .visit12 .patient{gap:12px;padding:11px 12px}
  .meter12{display:none}
  .jump12{gap:8px}
  .roomStream12 .liveTitle .jump12 button{font-size:.78rem}
@@ -1804,11 +1773,6 @@ body:has(.roomStream12) .bar{--nav:64px}
  .tools12 .tutorialSwitch,.tools12 .link{font-size:.794rem}
  .tools12 .tutorialSwitch .ic{width:15px}
  .visit12 .phase12{gap:2px;margin:auto 0;padding:6px 7px;min-height:36px;font-size:.8rem}
- .visit12 .patient{gap:9px;padding:10px}
- .visit12 .photo12{width:55px;height:63px}
- .visit12 .bio12 h2{font-size:1.12rem;margin-bottom:3px}
- .visit12 .bio12>div{font-size:.78rem}
- .visit12 .bio12 span+span:before{margin:0 4px}
  #app .roomStream12{--px:14px}
  #app .roomStream12 .liveTitle{gap:1px 8px;min-height:46px}
  .roomStream12 .liveTitle h2{font-size:1.025rem;flex:1 0 auto}
@@ -1825,8 +1789,6 @@ body:has(.roomStream12) .bar{--nav:64px}
  .log12 .line7,.log12 .from7{gap:7px}
  .log12 .line7>div:last-child,.log12 .incoming8{max-width:calc(100% - 35px)}
  .roomStream12 .me7,.roomStream12 .log12 .from7 .finding,.roomStream12 .log12 .line7>div:last-child{padding:10px 12px;font-size:.937rem}
- .thread12.open12{max-height:clamp(213px,32dvh,338px)}
- .thread12.open12.filing12{max-height:clamp(370px,57dvh,490px)}
  .roomStream12 .responses8{grid-template-columns:1fr;gap:7px}
  .roomStream12 .reply8{min-height:46px;font-size:.934rem;padding:9px 10px;gap:9px}
  .roomStream12 .rule12 span{display:none}
@@ -1846,10 +1808,7 @@ body:has(.roomStream12) .bar{--nav:64px}
 }
 
 
-#app .thread12.read12{height:auto;max-height:clamp(350px,calc(100dvh - 400px),655px)}
 #app .roomStream12 .log12 .cardTurn:empty{display:none}
-.thread12.above12{mask-image:linear-gradient(to bottom,transparent,black 14px)}
-.thread12.above12:focus-visible{mask-image:none}
 .roomStream12 .log12 .turn7+.cardTurn{border-top:1px solid #e7edee;padding-top:11px;margin-top:15px}
 .roomStream12 .log12 .turn7+.cardTurn .turnTitle{margin-top:0}
 .roomStream12 .log12 .turn7.cardTurn:has(.turnTitle:only-child){padding-block:9px 0}
@@ -1862,6 +1821,143 @@ body:has(.roomStream12) .bar{--nav:64px}
 .stepHelper12 #tour7 button{min-width:30px}
 #app .composer8:has(.stepHelper12 #tour7) .rule12{display:none}
 .log12 .filed12{color:#257266;font-weight:540;margin-left:2px}
+
+/* Conversation pages share the full-sized portrait banner used for other stations. */
+.visit12 .tools12{margin-bottom:18px}
+.tools12 .phase12{margin:0;min-height:33px;padding:5px 10px}
+.visit12 .patient{--height:152px;min-height:var(--height);margin-top:0}
+.visit12 .patient .portrait{width:clamp(180px,24%,210px);clip-path:inset(-18px 0 0 0)}
+.visit12 .patient .portrait img{left:50%;bottom:-5px;width:184px;max-width:106%}
+.visit12 .patient .bio{min-width:0;max-width:60%;padding-left:6px}
+.visit12 .bio h2{overflow-wrap:anywhere;line-height:1.16;text-wrap:balance}
+.visit12 .patient .trace{width:31%}
+@container visit (max-width:755px){
+ .visit12 .patient{--height:142px}
+ .visit12 .patient .portrait{width:171px}
+ .visit12 .patient .portrait img{width:172px}
+ .visit12 .patient .trace{width:24%;opacity:.6}
+ .visit12 .patient .bio h2{font-size:1.95rem}
+ .tools12{gap:10px}
+ .tools12 .phase12>span{display:none}
+}
+@container visit (max-width:610px){
+ .visit12 .patient{--height:130px}
+ .visit12 .patient .bio{max-width:none;flex:1;padding-right:10px}
+ .visit12 .patient .portrait{width:145px}
+ .visit12 .patient .portrait img{width:149px}
+ .visit12 .patient .bio h2{font-size:1.65rem}
+ .visit12 .patient .trace{display:none}
+}
+@container visit (max-width:460px){
+ .visit12 .patient{--height:115px}
+ .visit12 .patient .portrait{width:34%;max-width:138px}
+ .visit12 .patient .portrait img{width:135px;max-width:116%;bottom:-4px}
+ .visit12 .patient .bio h2{font-size:1.44rem}
+ .visit12 .patient .bio{padding-left:5px}
+ .visit12 .patient .meta,.visit12 .patient .reason{font-size:.86rem;gap:4px 6px}
+ .visit12 .tools12{gap:6px;margin-bottom:15px}
+ .visit12 .tools12 .phase12{padding:4px 6px;min-height:31px;gap:2px}
+ .visit12 .tools12 .tutorialSwitch{white-space:nowrap}
+}
+@container visit (max-width:345px){
+ .visit12 .patient{--height:104px}
+ .visit12 .patient .bio h2{font-size:1.29rem}
+ .visit12 .patient .meta{font-size:.81rem}
+ .tools12 .tutorialSwitch .ic{display:none}
+ .tools12 .selector{max-width:105px}
+}
+/* Never nest the conversation in a second viewport. */
+.roomStream12 .thread12{overflow:visible;display:block;position:relative;scroll-margin-block:75px;outline-offset:-2px}
+#app .roomStream12 .liveTitle{position:sticky;top:0;z-index:4;background:white;border-radius:16px 16px 0 0}
+#app .roomStream12 .liveTitle:has(.jump12:not([hidden])){box-shadow:0 3px 6px #25435a06}
+#app .roomStream12 .jump12 button{min-height:32px}
+#app .roomStream12 .jump12 button:focus-visible{border-radius:5px}
+#app .roomStream12 :is(button,input,.formarea,.composer8,.record12){scroll-margin-block:95px 18px}
+#app .roomStream12 .log12{--space13:14px;--face13:34px;--inset13:10px;--bubble13:16px;overflow-wrap:anywhere;word-break:normal}
+/* Each utterance and stage direction occupies a complete row, even during a reveal. */
+#app .roomStream12 :is(.log12,:where(#liveTurn),.turn7,.exchange10){
+ display:flex;flex-direction:column;min-width:0;align-items:stretch;gap:var(--space13);height:auto;max-height:none;flex:0 0 auto
+}
+#app .roomStream12 .log12 :is(.turn7,.exchange10,:where(#liveTurn),.me7,.line7,.from7,.observed,.verbal7,.pause8,.ptFace,.aside12,.first8,.miss8){
+ position:relative;inset:auto;float:none;min-width:0;flex:0 0 auto;margin-block:0;height:auto;max-height:none
+}
+#app .log12 .turn7:empty,#app .log12 #liveTurn:empty,#app .log12 .exchange10:empty{display:none}
+#app .roomStream12 .log12 .turn7.cardTurn:not(:first-child){margin:0;border-top:1px solid #e4ebee;padding-top:15px}
+#app .roomStream12 .log12 .turn7 .turnTitle{margin:0;padding:0}
+#app .log12 .me7{align-self:flex-end;width:fit-content;max-width:min(82%,39rem);margin:0;white-space:normal;text-align:left;border-radius:var(--bubble13) var(--bubble13) 4px var(--bubble13);background:#006d64;color:white}
+#app .roomStream12 .log12 :is(.line7,.from7){display:grid;grid-template-columns:var(--face13) minmax(0,1fr);gap:var(--inset13);align-items:end;width:100%;max-width:100%;margin:0}
+#app .log12 :is(.from7,.line7) .speaker7{grid-column:1;grid-row:1;align-self:end;width:var(--face13);height:var(--face13);margin:0 0 1px;border-radius:50%}
+#app .log12 :is(.line7,.from7)>div:last-child{grid-column:2;grid-row:1;min-width:0;width:fit-content;max-width:min(94%,38rem);justify-self:start;overflow-wrap:anywhere;white-space:normal;flex:none}
+#app .log12 :is(.line7>div:last-child,.from7 .finding,.me7,.verbal7){
+ box-sizing:border-box;min-height:0;height:auto;line-height:1.5;font-size:1rem;padding:11px 15px;overflow-wrap:anywhere
+}
+#app .log12 .from7 .finding{display:block;max-width:100%;width:fit-content;flex:none;margin:0;white-space:normal}
+#app .log12 .from7 .finding .what{display:block;width:auto;min-width:0;flex:none}
+#app .log12 .from7 .finding .speaker{width:auto;max-width:100%;margin:0 0 3px}
+#app .log12 .line7>div:last-child b,#app .log12 .from7 .speaker{font-size:.875rem}
+#app .log12 .from7 .finding.corrected .mark{display:flex;align-items:center;width:fit-content;max-width:100%;margin-top:8px}
+#app .log12 .from7 .finding .tag{display:flex;align-items:center;width:fit-content;max-width:100%;margin:7px 0 0;white-space:normal}
+#app .log12 .from7 button.finding .recordCTA12,#app .log12 .from7 button.observe9>span:last-child{display:flex;width:fit-content;max-width:100%;margin-top:9px;font-size:.875rem}
+#app .log12 :is(.observed,.aside12){line-height:1.55;font-size:.964rem;color:#425f70;align-items:flex-start;gap:8px}
+#app .log12 :is(.observed,.aside12)>div{min-width:0}
+#app .log12 .verbal7{margin:0;align-self:flex-start;max-width:100%}
+#app .log12 .past7{margin-top:0;align-self:flex-start}
+#app .log12 .line7.waiting8 .typing13{
+ display:flex;align-items:center;gap:11px;flex-wrap:wrap;width:fit-content;min-height:43px;
+ padding:10px 15px;background:#ecf4f7;border:1px solid #deebef
+}
+#app .log12 .typing13 b{line-height:1.4;color:#325369;margin:0}
+#app .log12 .typing13 .dots13{display:inline-flex;gap:5px;align-items:center;height:19px;flex-shrink:0}
+.dots13 i{display:block;width:8px;height:8px;border-radius:50%;background:#287c78;animation:dialogueDot13 1.2s ease-in-out infinite both}
+.dots13 i:nth-child(2){animation-delay:.15s}
+.dots13 i:nth-child(3){animation-delay:.30s}
+@keyframes dialogueDot13{
+ 0%,60%,100%{transform:translateY(2px) scale(.85);opacity:.4}
+ 30%{transform:translateY(-3px) scale(1.05);opacity:1}
+}
+@media(prefers-reduced-motion:no-preference){
+ #app .log12 .sent13{animation:question13 .22s cubic-bezier(.22,.74,.29,1) both}
+ #app .log12 .received13{animation:response13 .29s cubic-bezier(.23,.75,.23,1) var(--beat13,0ms) both}
+ #app .log12 .waiting8{animation:response13 .2s ease-out both}
+}
+@keyframes question13{from{opacity:.5;transform:translateY(4px) scale(.99);transform-origin:right bottom}to{opacity:1;transform:none}}
+@keyframes response13{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+ .dots13 i{animation:none;opacity:.8}
+}
+@container visit (max-width:535px){
+ #app .roomStream12 .log12{--space13:12px;--face13:28px;--inset13:7px}
+ #app .log12 .me7{max-width:92%}
+ #app .log12 :is(.line7,.from7)>div:last-child{max-width:100%}
+ #app .log12 :is(.me7,.line7>div:last-child,.from7 .finding,.verbal7){padding:10px 12px}
+ #app .log12 .line7 .speaker7 .ic,#app .log12 .from7 .speaker7 .ic{width:17px;height:17px}
+ #app .roomStream12 .jump12{gap:6px;justify-content:space-between}
+ #app .roomStream12 .jump12 .link{font-size:.83rem}
+ #app .roomStream12 .jump12 [data-room="latest"]{margin-left:0}
+ #app .roomStream12 .reply8{font-size:.976rem}
+}
+@media(max-height:460px){
+ #app .roomStream12 .liveTitle{position:static}
+}
+@media(max-width:1099px){
+ #workspace.docked:not(.zoomed) .ehrBody{overscroll-behavior-y:auto}
+ #workspace.docked.portraitMode:not(.zoomed) #ehrScreen{height:min(67dvh,586px);min-height:325px}
+ #workspace.docked.portraitMode:not(.zoomed) #tablet{width:min(405px,calc(100% - 30px))}
+}
+@media(max-width:680px){
+ #workspace.docked.portraitMode.zoomed #ehrScreen{height:94dvh}
+ #workspace.docked.portraitMode .ehrTabs{min-height:41px}
+ #workspace.docked.portraitMode .ehrTabs button{min-height:36px;font-size:.86rem;padding-inline:11px}
+}
+
+
+.compactHelp13:not(:empty){margin:0 var(--px) 15px}
+#app .roomStream12 .compactHelp13 #tour7{max-width:31rem;margin-left:0}
+#app .roomStream12 .log12 .from7 .finding .filed12{display:inline-flex}
+#app .roomStream12 .log12 .from7 button.finding .recordCTA12{min-height:38px}
+@media(min-width:1100px){
+ html:has(.roomStream12){scrollbar-gutter:stable}
+}
 
 </style>
 </head>
@@ -6862,12 +6958,13 @@ function save(){
 const jump=()=>{window.scrollTo(0,0);$('h1')?.focus({preventScroll:true})}
 const human=c=>faces[c.pic][3]?'Female':'Male'
 const ageMenu=()=>select('ages','Age group',['All age groups',...groups.map(g=>g.ages)],s.ageFilter,'sliders',-1)
+function patientBanner13(c){return `<section class="patient" aria-label="Patient">${artwork}<div class="portrait"><img src="${art[c.pic]}" alt=""></div>
+ <div class="bio"><h2>${esc(c.name)}</h2><div class="meta"><span>DOB ${displayDate(c.dob)}</span><b></b>${human(c)}</div>
+ <div class="reason">${icon('date')}<span>Visit on ${displayDate(c.visit)}</span></div></div></section>`}
 function head(c){
  if(inRoom12(c))return roomHead12(c)
  return `${shiftBase(c)}
- <section class="patient" aria-label="Patient">${artwork}<div class="portrait"><img src="${art[c.pic]}" alt=""></div>
- <div class="bio"><h2>${esc(c.name)}</h2><div class="meta"><span>DOB ${displayDate(c.dob)}</span><b></b>${human(c)}</div>
- <div class="reason">${icon('date')}<span>Visit on ${displayDate(c.visit)}</span></div></div></section>
+ ${patientBanner13(c)}
  ${c.plan.length>1?`<div class="steps steps${c.plan.length}" role="group" aria-label="Visit progress">${c.plan.map((p,j)=>`<button data-step="${p}" ${p===c.phase?'aria-current="step"':''} class="${checked(c,p)?'passed':''}" ${j>c.checked.length?'disabled':''}><i>${checked(c,p)?icon('verify'):j+1}</i>${parts[p]}</button>`).join('')}</div>`:''}`
 }
 function progress(){
@@ -7970,7 +8067,7 @@ function ehrContent(c){
  box('Payment history',r.appointments.map(a=>pairRow(displayDate(a.date),money(a.paid)+' received')).join('')||'<div class="pending">No previous payments</div>')
  if(chartTab==='review')content=reviewPanel(c)
  if(chartTab==='cases')content=archivePanel()
- const vertical=!!s.portrait
+ const vertical=verticalEHR13()
  const back=viewingCase?'<button class="returnActive" data-ehr="resume">Return to active patient</button>':''
  return `<div class="ehrHeader"><span>${icon('scope')} Cedar Grove <span class="clinicWord">Clinic</span></span>
  <div><button data-ehr="cases" aria-label="Search completed cases" title="Completed cases">${icon('history')}<span>Cases</span></button>
@@ -7982,6 +8079,10 @@ function ehrContent(c){
  <div class="ehrBody" tabindex="0" aria-label="Chart details">${content}</div></div>
  <div class="ehrFooter">${viewingCase?'Archived visit':'Simulated EHR'} · Fictional records only</div>`
 }
+// Remember the user's rotation separately in compact and desktop layouts.
+const compactEHR13=window.matchMedia?.('(max-width: 820px), (max-width: 1099px) and (any-pointer: coarse), (max-height: 540px) and (max-width: 980px)')||{matches:false}
+function verticalEHR13(){return compactEHR13.matches?s.mobilePortrait!==false:!!s.portrait}
+compactEHR13.addEventListener?.('change',()=>{if(page==='sim'){updateTablet();syncRoom12();liveCoach()}})
 function updateTablet(refresh=false){
  tablet.hidden=page!=='sim'
  if(tablet.hidden){desk.className='';return}
@@ -7993,7 +8094,7 @@ function updateTablet(refresh=false){
  }
  if(!tablet.firstChild)tablet.innerHTML=`<button class="ehrToggle" data-ehr="open" aria-controls="ehrScreen" aria-label="Open EHR" aria-expanded="false">${icon('clip')}<span>EHR</span></button><div id="ehrScreen"></div>`
  const pane=$('#ehrScreen')
- desk.className=(chartOpen?'docked ':'')+(s.portrait?'portraitMode ':'')+(largeTablet&&chartOpen?'zoomed':'')
+ desk.className=(chartOpen?'docked ':'')+(verticalEHR13()?'portraitMode ':'')+(largeTablet&&chartOpen?'zoomed':'')
  $('#tablet .ehrToggle').hidden=chartOpen
  pane.hidden=!chartOpen
  if(!chartOpen)return
@@ -8052,7 +8153,7 @@ tablet.addEventListener('click',async e=>{
   viewingCase=saved;reviewFilter='all';chartTab='review'
  }else if(d.show)reviewFilter=d.show
  else if(d.ehr==='open'){chartOpen=true}
- else if(d.ehr==='turn'){s.portrait=!s.portrait;save()}
+ else if(d.ehr==='turn'){s[compactEHR13.matches?'mobilePortrait':'portrait']=!verticalEHR13();save()}
  else if(d.ehr==='zoom')largeTablet=!largeTablet
  else if(d.ehr==='resume'){viewingCase=null;chartTab='summary'}
  else if(d.ehr){chartTab=d.ehr;reviewFilter='all'}
@@ -8669,9 +8770,10 @@ function entryAction(key,value){
 }
 
 let typing8=null
-function isTyping(c,q){return !!q&&typing8?.c===c&&typing8.id===q.id}
+function isTyping(c,q,key){return typing8?.c===c&&typing8.id===(q?.id||key)}
 function waitBubble(c,who){
- return `<div class="line7 waiting8" role="status" aria-label="Waiting for a response"><div class="speaker7">${participant(c,who)}</div><div><span></span><span></span><span></span></div></div>`
+ const name=who==='Observation'||!who?given(c):who
+ return `<div class="line7 waiting8" role="status" aria-live="polite" aria-label="${esc(name)} is responding"><div class="speaker7">${participant(c,name)}</div><div class="typing13"><b>${esc(name)}</b><span class="dots13" aria-hidden="true"><i></i><i></i><i></i></span></div></div>`
 }
 function attempts8(c,q,who,review=false){
  if(!q)return ''
@@ -8706,8 +8808,8 @@ function caseExchange(c,e,review=false,context=false){
  const f=e.lines[0],q=speechFor(c,0,f.id)
  const who=e.echo?.speaker||(f.action?years(c)<6?c.parent:given(c):f.speaker)
  const words=attempts8(c,q,who,review)+utter(c,'You',interviewQuestion(c,e))
- const body=isTyping(c,q)?waitBubble(c,who):context?utter(c,f.speaker,f.text,f.action):`<div class="from7"><span class="speaker7">${participant(c,f.speaker)}</span><div class="incoming8">${finding(c,f,review)}${entryReceipt(c,e,review)}</div></div>`
- const scene=isTyping(c,q)?'':(e.motion?observation(e.motion):'')+(e.echo?utter(c,e.echo.speaker,e.echo.words):'')+(e.youngReply?utter(c,given(c),e.youngReply):'')+(e.childCue?observation(e.childCue):'')+(e.hesitation?utter(c,f.speaker,e.hesitation)+utter(c,'You',e.support):'')
+ const body=isTyping(c,q,'y0'+f.id)?waitBubble(c,typing8.continued?f.speaker:who):context?utter(c,f.speaker,f.text,f.action):`<div class="from7"><span class="speaker7">${participant(c,f.speaker)}</span><div class="incoming8">${finding(c,f,review)}${entryReceipt(c,e,review)}</div></div>`
+ const scene=isTyping(c,q,'y0'+f.id)&&!typing8.continued?'':(e.motion?observation(e.motion):'')+(e.echo?utter(c,e.echo.speaker,e.echo.words):'')+(e.youngReply?utter(c,given(c),e.youngReply):'')+(e.childCue?observation(e.childCue):'')+(e.hesitation?utter(c,f.speaker,e.hesitation)+utter(c,'You',e.support):'')
  const reflection=review&&c.voice&&f.cat===8?'<div class="listening10"><b>Listening</b> · '+esc(listeningNote10[c.voice.lead])+'</div>':''
  return `<div class="turn7">${words}${scene?'<div class="exchange10">'+scene+'</div>':''}${body}${reflection}</div>`
 }
@@ -8725,7 +8827,7 @@ function showScript(c,t,n,review=false){
   const q=speechFor(c,c.phase,t.key+'_'+j)
   const intro=j===0&&t.med?medicationLead(c,t.key):''
   const start=attempts8(c,q,who,review)+utter(c,'You',intro?intro+' '+ask:ask)
-  if(isTyping(c,q)){suspended=true;return start+waitBubble(c,who)}
+  if(isTyping(c,q,'y'+c.phase+t.key+'_'+j)){suspended=true;return start+waitBubble(c,who)}
   const reply=Array.isArray(words)?`<div class="verbal7"><b>${esc(who)} · Responses to questionnaire</b>${words.map(([item,value])=>`<div><span>${esc(item)}</span><em>“${esc(value)}”</em></div>`).join('')}</div>`:utter(c,who,words,note)
   const face=t.pain?.face!==undefined&&j===(t.pain?.voice?.askAgain?1:0)?`<div class="ptFace">${expression(t.pain.face)}<div><b>Patient’s selection</b><small>Practice illustration</small></div></div>`:''
   return start+observation(action)+reply+face
@@ -8765,9 +8867,8 @@ function roomHead12(c){
  const choose=c.retry?'<button data-do="end" class="link">End review</button>':d?'':c.number?'<button class="link" data-do="setup">Choose case</button>':ageMenu()
  const steps=c.plan.length>1?`<button type="button" class="phase12" aria-label="Visit steps, ${c.plan.indexOf(c.phase)+1} of ${c.plan.length}" data-room="steps" aria-haspopup="dialog"><span>Visit steps</span> <strong>${c.plan.indexOf(c.phase)+1}/${c.plan.length}</strong>${icon('down')}</button>`:''
  return `<div class="visit12"><div class="tools12"><h1 tabindex="-1">${job}<span>${kind}</span></h1>
- ${choose}${c.retry?'':`<button class="tutorialSwitch" data-do="teach" aria-pressed="${!!c.guided}">${icon('book')} ${c.guided?'Tutorial on':'Start tutorial'}</button>`}</div>
- <section class="patient" aria-label="Patient">${artwork}<div class="photo12"><img src="${art[c.pic]}" alt=""></div>
- <div class="bio12"><h2>${esc(c.name)}</h2><div><span>DOB ${displayDate(c.dob)}</span><span>${human(c)}</span><span>Visit ${displayDate(c.visit)}</span></div></div>${steps}</section></div>`
+ ${choose}${steps}${c.retry?'':`<button class="tutorialSwitch" data-do="teach" aria-pressed="${!!c.guided}">${icon('book')} ${c.guided?'Tutorial on':'Start tutorial'}</button>`}</div>
+ ${patientBanner13(c)}</div>`
 }
 function stepMenu12(c){
  const items=c.plan.map((p,j)=>{
@@ -8800,18 +8901,7 @@ function roomAction12(b){
   panel.close();c.nextSubject=id;return goDialogue()
  }
  const box=$('.thread12')
- if(!box)return
- if(room==='latest'||room==='start'){
-  box.scrollTop=room==='latest'?box.scrollHeight:0
-  scrollState12(box)
-  box.focus({preventScroll:true})
-  if(box.getBoundingClientRect().top<0)box.closest('.stream8').scrollIntoView({block:'start'})
- }
- if(room==='miss'){
-  const targets=[...box.querySelectorAll('.miss8,.corrected .wrong,.formarea .wrong')].filter(x=>x.getClientRects().length)
-  const next=targets.find(el=>el.getBoundingClientRect().top>box.getBoundingClientRect().top+35)||targets[0]
-  if(next){const part=next.closest('.finding,.frow,.miss8')||next;box.scrollTop+=part.getBoundingClientRect().top-box.getBoundingClientRect().top-20;box.focus({preventScroll:true})}
- }
+ if(box)jumpChat13(room,box)
 }
 function turnProgress12(c){
  if(checked(c))return ''
@@ -8845,9 +8935,8 @@ function entryScene12(c){
  else if(c.phase===3&&!start)room=c.parent?'You turn back to the family to ask about pain and review the home medication list.':'You turn back to '+given(c)+' to ask about pain and review the home medication list.'
  return description+(room?`<div class="aside12">${icon('eye')}<em>${esc(room)}</em></div>`:'')
 }
-function transcript12(c,body,ready,positioned){
- const reviewing=checked(c)
- return `<div class="thread12${reviewing?' read12':''}${ready?' filing12':''}${positioned?' open12':''}" tabindex="0" role="region" aria-label="Conversation history"><div class="log12">${entryScene12(c)}${body}</div></div>`
+function transcript12(c,body){
+ return `<div class="thread12${checked(c)?' read12':''}" role="region" aria-label="Conversation history"><div class="log12">${entryScene12(c)}${body}</div></div><div class="stepHelper12 compactHelp13"></div>`
 }
 function replyOptions(c,q,who,focusable){
  if(!q||isTyping(c,q))return ''
@@ -8880,7 +8969,7 @@ function liveInterview(c){
    }
  }
  const body=context+shown.filter(t=>t!==last).map(e=>caseExchange(c,e,done)).join('')+`<div id="liveTurn">${last?caseExchange(c,last,done):''}${mistakes}</div>`
- const thread=transcript12(c,body,!!current,!!(shown.length||mistakes))
+ const thread=transcript12(c,body)
  return `<div class="interview live7 plain9"><section class="card transcript stream8 roomStream12">
  ${chatHeader12(c,done?'Interview review':'Patient interview')}${thread}${next}</section>
  <aside class="card chart" aria-label="Intake chart">${filing(c)}</aside></div>`
@@ -8923,78 +9012,84 @@ function consultation(c){
   }
  }
  const footer=done||(!pending.length&&!at)?actions(c):pauseControls(c)
- const thread=transcript12(c,history,ready,!!(prior.length||at||c.replies?.[q?.id]?.length))
+ const thread=transcript12(c,history)
  return `<section class="card activity dialogue7 stream8 roomStream12">${chatHeader12(c,title+(done?' · Review':''))}<div id="consultNow">${thread}${next}</div>${footer}</section>`
 }
 
-// Keep the transcript open during charting. Only a new exchange moves the reading position.
-function scrollState12(box){
- const row=$('.jump12')
- if(!row||!box)return
- const overflow=box.scrollHeight-box.clientHeight>4
- box.classList.toggle('above12',overflow&&box.scrollTop>7)
- row.hidden=!overflow
- if(!overflow)return
- row.querySelector('[data-room="start"]').disabled=box.scrollTop<4
- row.querySelector('[data-room="latest"]').disabled=box.scrollTop+box.clientHeight>box.scrollHeight-4
- row.querySelector('[data-room="miss"]').hidden=!box.classList.contains('read12')||!box.querySelector('.miss8,.corrected .wrong,.formarea .wrong')
-}
-let roomResize12=null,roomTurn12=null
-function syncRoom12(previous=null){
- roomResize12?.disconnect()
- const box=$('.thread12')
- if(!box){roomTurn12=null;return}
- const c=s.c,p=c.phase
- const reading=checked(c)
- const token=[c.n,c.number,p,reading,c.spoken?.[p]?.length,c.interviewNow,c.turn?.key,c.dialHistory?.[c.turn?.key],typing8?.id,Object.values(c.replies||{}).reduce((a,v)=>a+v.length,0)].join('/')
- const same=previous&&roomTurn12===token
- roomTurn12=token
- const pinned=!same?!reading:previous.pinned
- box.scrollTop=pinned?box.scrollHeight:same?previous.top:0
- scrollState12(box)
- let follow=pinned
- box.addEventListener('scroll',()=>{
-  follow=box.scrollTop+box.clientHeight>=box.scrollHeight-5
-  scrollState12(box)
- },{passive:true})
- if(typeof ResizeObserver!=='undefined'){
-   roomResize12=new ResizeObserver(()=>{
-    if(!box.isConnected)return
-    if(follow)box.scrollTop=box.scrollHeight
-    scrollState12(box)
-   })
-   roomResize12.observe(box);roomResize12.observe(box.firstElementChild)
+// Page navigation. The whole transcript is in document flow, including previous turns.
+const misses13='.miss8,.corrected .wrong,.formarea .wrong'
+const reduced13=()=>window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+function jumpChat13(room,box){
+ const title=box.closest('.roomStream12').querySelector('.liveTitle')
+ if(room==='latest')return moveToExchange(true)
+ let target=box.firstElementChild
+ if(room==='miss'){
+  const errors=[...box.querySelectorAll(misses13)].filter(el=>el.getClientRects().length)
+  const first=errors.find(el=>el.getBoundingClientRect().top>title.offsetHeight+34)||errors[0]
+  if(!first)return
+  target=first.closest('.finding,.frow,.miss8')||first
  }
+ if(room==='start'){
+  const heading=$('.visit12 .patient')
+  if(heading)target=heading
+ }
+ const offset=room==='start'?19:title.offsetHeight+16
+ scrollPage13(target.getBoundingClientRect().top-offset,true)
+ target.tabIndex=-1
+ target.focus({preventScroll:true})
 }
-function moveToExchange(){
+function scrollPage13(delta,jump=false){
+ if(Math.abs(delta)<3)return
+ window.scrollBy({top:delta,behavior:reduced13()||jump&&Math.abs(delta)>innerHeight*2?'instant':'smooth'})
+}
+function syncRoom12(){
+ const box=$('.thread12'),row=$('.jump12')
+ if(!box||!row)return
+ const wrong=box.classList.contains('read12')&&!!box.querySelector(misses13)
+ row.querySelector('[data-room="miss"]').hidden=!wrong
+ row.hidden=!(wrong||box.querySelector('.me7,.from7,.verbal7'))||!wrong&&box.offsetHeight<innerHeight*.45
+}
+window.addEventListener('resize',syncRoom12,{passive:true})
+function moveToExchange(jump=false,arrived=false){
  const box=$('.thread12')
- if(!box||panel.open)return
- box.scrollTop=box.scrollHeight
- scrollState12(box)
- const item=$('.thread12 .waiting8')||$('#liveTurn button.finding:not(.filed)')||$('.composer8 .reply8:enabled')||$('.roomStream12 .formarea,.roomStream12 .save7,.roomStream12 .askChoice')||$('[data-do="check"]')
- if(!item)return
- const composer=item.closest('.composer8')
- const target=composer||item.closest('.record12')||item
- const r=target.getBoundingClientRect()
- const form=target.classList.contains('record12')
- const margin=Math.min(innerHeight*.33,220)
- if(!item.classList.contains('waiting8')){
-  // Reveal the decision and enough of the exchange to read the reply above it.
-  if(r.top<(composer||form?Math.min(margin,100):20)||r.bottom>innerHeight-16||form){
-    const y=form?margin:Math.max(16,Math.min(margin,innerHeight-r.height-26))
-    const delta=form&&r.top>=40&&r.bottom<innerHeight?0:r.top-y
-    if(Math.abs(delta)>6)window.scrollBy({top:delta,behavior:'instant'})
+ if(!box||panel.open||largeTablet)return
+ const waiting=box.querySelector('.waiting8')
+ if(s.c.guided&&!waiting&&innerWidth<1100)drawCoach()
+ const entry=$('#liveTurn button.finding:not(.filed)')||$('.composer8 .reply8:enabled')||$('.roomStream12 .record12 .formarea,.roomStream12 .record12 .save7,.roomStream12 .askChoice')||$('[data-do="check"]')
+ const item=waiting||entry
+ const target=item?.closest('.composer8,.record12')||item||box
+ const edge=$('.roomStream12 .liveTitle').offsetHeight+17
+ const recent=$$('.log12 .me7').at(-1)
+ const bounds=target.getBoundingClientRect()
+ const floor=innerHeight-22
+ let delta=0
+ // Show the new exchange together. Long forms and reply lists continue below the fold.
+ if(jump||arrived||waiting){
+  const ask=recent?.getBoundingClientRect()||bounds
+  const end=box.getBoundingClientRect().bottom
+  const bottom=item?Math.min(bounds.bottom+(entry?.matches('button.finding')&&!waiting&&s.c.guided&&innerWidth<1100?106:0),end+Math.max(90,innerHeight*.27)):end
+  const start=jump?Math.max(ask.top,Math.min(end-(floor-edge),end-95)):ask.top
+  if(jump)delta=start-edge
+  else if(waiting&&bounds.bottom<innerHeight*.61)delta=bounds.bottom-innerHeight*.61
+  else if(ask.top<edge||bottom>floor)delta=Math.min(start-edge,Math.max(0,bottom-floor))
+ }else{
+  const context=Math.min(220,innerHeight*.27)
+  if(bounds.top<edge||bounds.bottom>floor){
+   const y=Math.max(edge+Math.min(84,innerHeight*.11),Math.min(edge+context,floor-bounds.height))
+   delta=bounds.top-y
   }
+ }
+ scrollPage13(delta,jump)
+ if(item&&!waiting&&!jump){
   if(!item.matches('button'))item.tabIndex=-1
   item.focus({preventScroll:true})
  }
  liveCoach()
 }
-
-
 function goDialogue(){
  active='';save();render();moveToExchange()
 }
+
 function takeLine(c,focus){
  delete c.nextSubject
  if(c.phase===0){
@@ -9009,6 +9104,58 @@ function takeLine(c,focus){
  delete c.monthView
  ;(c.dialHistory??={})[t.key]=Math.min(t.script.length,focus.n+1)
 }
+// Allow time for a reply, adjusted for length and conversational style.
+function responseDelay13(c,focus,correct){
+ const t=focus.t,script=t.script?.[focus.n]
+ const words=correct?(t.lines?.[0]?.text??script?.[1]??''):''
+ const length=Array.isArray(words)?words.flat().join(' ').length:String(words).length
+ const tempo={rushed:0,talkative:50,quiet:320,guarded:380,precise:260,worried:180}[c.voice?.lead]??120
+ const beat=((c.pic*17+Number(focus.n||0)*37+(c.spoken?.[0]?.length||0)*89)%209)
+ return Math.round(2200+Math.min(740,length*4)+tempo+beat)
+}
+function animateReply13(continued=false){
+ const messages=$$('.log12 .me7,.log12 .line7,.log12 .observed,.log12 .from7,.log12 .verbal7,.log12 .ptFace,.log12 .pause8')
+ const last=messages.findLastIndex(el=>el.classList.contains('me7')&&(continued||!el.closest('.exchange10')))
+ if(last<0||reduced13())return
+ for(const [i,node] of messages.slice(last+1).entries()){
+  node.style.setProperty('--beat13',Math.min(i,5)*235+'ms')
+  node.classList.add('received13')
+ }
+}
+function playTurn13(c,focus,id,correct){
+ const phase=c.phase
+ const timer=typing8={c,id,phase}
+ // Keep the question in the same place when the six reply choices leave the page.
+ const oldTop=app.getBoundingClientRect().top
+ app.style.minHeight=Math.max(0,Math.ceil(innerHeight-oldTop))+'px'
+ goDialogue()
+ const out=$$('.log12 .me7').at(-1)
+ if(out&&!reduced13())out.classList.add('sent13')
+ const schedule=ms=>requestAnimationFrame(()=>setTimeout(finish,ms))
+ function finish(){
+   if(typing8!==timer)return
+   const show=s.c===c&&page==='sim'&&phase===c.phase
+   const dots=$('.log12 .waiting8')?.getBoundingClientRect()
+   const follow=show&&(!dots||dots.top<innerHeight&&dots.bottom>0)&&!panel.open&&!largeTablet
+   const continued=!!timer.continued
+   const pause=show&&correct&&!continued&&phase===0&&focus.t.hesitation&&focus.t.support
+   if(pause)timer.continued=true
+   else typing8=null
+   if(!show){app.style.removeProperty('min-height');return}
+   // A hesitant patient gets to pause again after the assistant's reassurance.
+   if(follow)app.style.minHeight=Math.max(0,Math.ceil(innerHeight-app.getBoundingClientRect().top))+'px'
+   else app.style.removeProperty('min-height')
+   render(false,true)
+   animateReply13(continued)
+   if(follow)moveToExchange(false,true)
+   if(pause){
+    const dots=$('.log12 .waiting8')
+    const stagger=parseInt(dots?.style.getPropertyValue('--beat13')||'0',10)
+    schedule(2280+stagger)
+   }
+ }
+ schedule(responseDelay13(c,focus,correct))
+}
 function speak8(id,i){
  const c=s.c,phase=c.phase
  if(typing8?.c===c||checked(c)||panel.open||c.interviewNow&&phase===0||![0,3,4].includes(phase))return
@@ -9017,19 +9164,9 @@ function speak8(id,i){
  if(!q||q.id!==id||!logChoice(c,q,i))return
  if(q.correct===i)takeLine(c,focus)
  else c.nextSubject=focus.key
- const timer=typing8={c,id}
- goDialogue()
- const wait=matchMedia('(prefers-reduced-motion: reduce)').matches?180:Math.min(1120,560+q.options[i].length*4)
- setTimeout(()=>{
-   if(typing8!==timer)return
-   typing8=null
-   if(s.c!==c||page!=='sim'||phase!==c.phase)return
-   render()
-   const incoming=$('#liveTurn .turn7:last-of-type .from7')||$$('#consultNow .line7,#consultNow .verbal7').at(-1)
-   if(q.correct===i)incoming?.classList.add('arrived8')
-   moveToExchange()
- },wait)
+ playTurn13(c,focus,id,q.correct===i)
 }
+
 function nextExchange(action){
  const c=s.c
  const [op,key]=action.split(':')
@@ -9045,7 +9182,10 @@ function nextExchange(action){
  if(op==='legacy'||op==='plan'){
   const focus=interview?interviewPending(c):consultPending(c)
   if(!focus||focus.q||(!focus.t?.plan&&focus.key!==key))return
-  takeLine(c,focus);goDialogue();return
+  takeLine(c,focus)
+  if(op==='plan')goDialogue()
+  else playTurn13(c,focus,'y'+c.phase+focus.key+(interview?'':'_'+focus.n),true)
+  return
  }
  if(interview)return
  const cards=consultCards(c)
@@ -9169,7 +9309,7 @@ function drawCoach(){
   guideNode.setAttribute('aria-label','Tutorial')
   guideNode.setAttribute('aria-live','polite')
  }
- const helper=!panel.open&&(innerWidth<1100||innerHeight<620)&&target.closest('.composer8')?.querySelector('.stepHelper12')
+ const helper=!panel.open&&(innerWidth<1100||innerHeight<620)&&(target.closest('.composer8')?.querySelector('.stepHelper12')||target.closest('.roomStream12')?.querySelector('.compactHelp13'))
  const host=panel.open?panel:helper||document.body
  if(guideNode.parentElement!==host)host.appendChild(guideNode)
  const r=target.getBoundingClientRect(),W=innerWidth,H=innerHeight
@@ -9188,7 +9328,8 @@ function drawCoach(){
  const ehr=firstVisible('#ehrScreen')?.getBoundingClientRect()
  const work=app.getBoundingClientRect()
  const free=ehr&&ehr.left>=work.right-1&&ehr.bottom+h+36<H&&ehr.width>w
- if(small){x=15;y=target.closest('.roomStream12')&&r.bottom>H-h-26&&r.top<H?12:H-h-18;side=''}
+ if(small&&free&&target.closest('.roomStream12')){x=ehr.left+5;y=ehr.bottom+19;side=''}
+ else if(small){x=15;y=target.closest('.roomStream12')&&r.bottom>H-h-26&&r.top<H?12:H-h-18;side=''}
  else if(!panel.open&&free){
   const middle=r.top+r.height/2
   x=ehr.left+5
@@ -9220,9 +9361,8 @@ for(const evt of ['scroll','resize','change','input','click','pointerup','toggle
 panel.addEventListener('close',liveCoach)
 
 
-function render(scroll=false){
- const box=$('.thread12')
- const oldRoom=box&&!scroll?{top:box.scrollTop,pinned:box.scrollTop+box.clientHeight>=box.scrollHeight-4}:null
+function render(scroll=false,keepSpace=false){
+ if(!keepSpace&&(!typing8||typing8.c!==s.c||typing8.phase!==s.c.phase||page!=='sim'))app.style.removeProperty('min-height')
  stopBreath()
  $$('nav button').forEach(b=>{if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})
  $$('[data-unit]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.unit===s.unit)))
@@ -9233,7 +9373,7 @@ function render(scroll=false){
  updateTablet()
  if(!canSave)app.insertAdjacentHTML('afterbegin','<p class="hint">Storage unavailable. Keep this tab open to preserve your progress.</p>')
  if(scroll)jump()
- syncRoom12(oldRoom)
+ syncRoom12()
  liveCoach()
 }
 function navigate(dest){
