@@ -2053,6 +2053,101 @@ body:has(.visit12) .bar{--nav:64px}
 }
 @media(prefers-reduced-motion:reduce){#dayCard14{animation:none}}
 
+
+/* Lab panels fit the current workspace width, including a docked portrait EHR. */
+.labSheet15{--labline:#d8e5e5;color:#172e40}
+.labOrder15,.labOrder15>div,.labPanel15 h3,.labLine15,.labValue15,.labReview15>div:first-child,.labBand15>span,.labKeys15,.ehrLabRow15>div{display:flex;align-items:center}
+.labOrder15{gap:11px;background:#eff8f6;color:#12493f;padding:12px 16px;border-radius:11px;border:1px solid #d3e9e4}
+.labOrder15>.ic{width:28px;height:28px;color:#006858}
+.labOrder15>div{flex-direction:column;align-items:flex-start}
+.labOrder15 b,.labPanel15 h3{font-size:1rem;font-weight:670}
+.labOrder15 span{font-size:.9rem;color:#425f61}
+.labOrder15 button{margin-left:auto;min-height:36px;font-size:.92rem}
+.labPanel15{margin:19px 0 0}
+.labPanel15 h3{border-bottom:1px solid #cddbdc;gap:9px;color:#214459;padding:6px 0 11px;line-height:1.3}
+.labPanel15 h3 .ic{color:#21756d;width:21px;height:21px}
+.labPanel15 h3 span{margin-left:auto;flex-shrink:0;font-size:.875rem;font-weight:510;color:#526875}
+.labLine15{gap:15px;padding:10px 0;border-bottom:1px solid #e3ebed;min-height:63px}
+.labLine15:last-child,.labReview15:last-child{border-bottom:0}
+.labValue15{flex:1;justify-content:space-between;gap:12px;min-width:0}
+.labValue15 b{font-size:1rem;font-weight:580;line-height:1.28}
+.labValue15>span{min-width:147px;font-size:1.13rem;font-weight:680;white-space:nowrap;font-variant-numeric:tabular-nums}
+.labValue15 small{color:#496273;font-size:.9rem;margin-left:4px;font-weight:510}
+.labLine15 .picks{flex-shrink:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.labLine15 .picks button{font-size:.9rem;min-height:42px;min-width:108px;padding:6px 11px;border-radius:9px}
+.labLine15 .picks button[aria-pressed=true]{color:var(--strong);background:#ddf5ed;border-color:#008574}
+.labLine15 .picks button:focus-visible{outline-offset:1px}
+.labFoot15,.labKeys15{margin:15px 0;color:#506679;font-size:.9rem;line-height:1.5}
+.labKeys15{gap:5px;flex-wrap:wrap}
+.labKeys15 kbd{padding:2px 6px;border:1px solid #c2d0d6;border-radius:5px;font:600 .84rem/1.25 Inter,Arial,sans-serif;background:#f9fbfc;color:#364f5d}
+.labReview15{border-bottom:1px solid #dce6e8;padding:17px 0 15px}
+.labReview15>div:first-child{gap:6px 14px;flex-wrap:wrap;justify-content:space-between}
+.labReview15>div:first-child>b{font-size:1.04rem;font-weight:650}
+.labBand15>span{font-size:.91rem;color:#445d6f;gap:6px;margin-top:5px;flex-wrap:wrap}
+.labBand15>span b{font-weight:630;color:#1c3c4d}
+.labBand15 .gauge{margin-top:10px;padding:12px 14px 10px}
+.labBand15 .scaleTop{flex-wrap:wrap}
+.labBand15 .scaleTop span{display:none}
+.labBand15 .scaleTop strong{font-size:1rem}
+.labBand15 .legendItem{padding-inline:2px}
+.ehrLabInfo15{padding:10px 12px;background:#e3f1fa;border-radius:7px;color:#173e5a;font-size:.91rem;margin-bottom:9px}
+.ehrLabInfo15>div{margin-top:2px;font-size:.875rem;color:#415f72}
+.ehrLabRow15{border-top:1px solid #e4eaee;padding:9px 0;line-height:1.35}
+.ehrLabRow15>div{gap:3px 10px;justify-content:space-between;flex-wrap:wrap}
+.ehrLabRow15>div:first-child{font-size:.92rem}
+.ehrLabRow15>div+div{margin-top:4px}
+.ehrLabRow15 small,.ehrLabRow15 b{font-size:.875rem;color:#4b6377}
+.ehrLabRow15 b{color:#006556;font-weight:630}
+.ehrLabRow15 b.flagged15{color:#a4481d}
+.ehrLabRow15>small{display:block;margin-top:3px}
+.labIntro15 .primary{margin-top:12px;border-radius:9px}
+.labGuide15 dl{margin:0}
+.labGuide15 dl>div{display:grid;grid-template-columns:1.5fr 1fr;gap:10px;padding:12px 0;border-top:1px solid #dbe5e7}
+.labGuide15 dl>div:last-child{padding-bottom:0}
+.labGuide15 dt,.labGuide15 dd{font-size:1rem;font-weight:650}
+.labGuide15 dt span{display:block;font-size:.92rem;font-weight:460;color:#506678;margin-top:3px}
+.labGuide15 dd{align-self:center;text-align:right;color:#075b51;font-variant-numeric:tabular-nums;margin:0}
+@container visit (max-width:685px){
+ .labLine15{gap:9px}
+ .labValue15>span{min-width:128px}
+ .labLine15 .picks button{min-width:95px;padding:6px 7px;font-size:.875rem}
+ .labValue15{gap:8px}
+}
+@container visit (max-width:575px){
+ .labLine15{flex-direction:column;align-items:stretch;gap:8px;padding:12px 0}
+ .labValue15>span{min-width:0;text-align:right;font-size:1.06rem}
+ .labValue15 small{font-size:.875rem}
+ .labLine15 .picks button{min-height:42px;font-size:.94rem}
+ .labOrder15{padding:10px 11px;gap:6px;flex-wrap:wrap}
+ .labOrder15>.ic{width:20px;height:20px}
+ .labOrder15>div{flex:auto}
+ .labOrder15 button{font-size:.88rem;min-height:30px}
+ .labOrder15>div span{font-size:.875rem}
+ .labPanel15 h3{gap:6px;flex-wrap:wrap}
+ .labPanel15 h3 .ic{width:18px;height:18px}
+ .labBand15 .gauge{padding:10px 8px}
+ .labBand15 .gLegend{gap:3px}
+ .labBand15 .legendItem{flex-direction:column;justify-content:flex-start;gap:2px;font-size:.875rem;line-height:1.28;min-width:0}
+ .labBand15 .legendItem b{font-size:.875rem;overflow-wrap:anywhere;text-align:center}
+ .labBand15 .legendItem span{gap:4px}
+ .labGuide15 dl>div{grid-template-columns:1fr;gap:5px}
+ .labGuide15 dd{text-align:left}
+ .labKeys15{display:none}
+ .labTopics15{display:flex;flex-wrap:wrap}
+ .labTopics15 button{flex:1 1 29%;min-height:42px;font-size:.885rem}
+}
+@container visit (max-width:385px){
+ .labBand15 .legendItem i{display:none}
+ .labPanel15 h3 span{font-size:.83rem}
+ .labOrder15>.ic{display:none}
+ .labOrder15 button{margin:0}
+ .labSheet15 .labReview15 .labBand15 .gLegend{grid-template-columns:1fr}
+ .labBand15 .legendItem{flex-direction:row;align-items:center;justify-content:space-between;padding:5px 8px}
+ .labBand15 .legendItem i{display:inline-block}
+ .labTopics15 button{flex:1 1 41%}
+}
+@media (pointer:coarse){.labKeys15{display:none}}
+
 </style>
 </head>
 <body>
@@ -3975,7 +4070,7 @@ function immediateCase(c,s,scene){
  urgentCapture(c,scene)
  if(c.g<6)makeGrowth(c)
  registration(c);metricStation(c);attachNotes(c);if(c.growth)growthExercise(c)
- setArrival12(c);c.plan=[7,8,2];c.phase=7;s.c=c
+ setArrival12(c);c.plan=[7,8,2];prepareLabs15(c);c.phase=7;s.c=c
  return c
 }
 
@@ -6620,8 +6715,113 @@ function logChoice(c,q,i){
 }
 
 const faces=[[6,10,false,1],[6,10,false,0],[9,12,false,1],[3,5,false,0],[3,5,false,1],[1,2,false,0],[1,2,false,1],[1,9,true,0],[1,9,true,1],[13,17,false,0],[13,17,false,1],[18,31,false,0],[20,33,false,1],[32,50,false,0],[35,55,false,1],[47,64,false,0],[65,87,false,1],[65,87,false,0],[1,8,true,1],[1,8,true,0],[1,8,true,1],[1,8,true,0],[1,8,true,1],[6,11,true,0],[6,11,true,1],[6,11,true,0],[6,11,true,1],[6,11,true,0],[1,2,false,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[2,3,false,0],[2,3,false,1],[2,3,false,0],[2,3,false,1],[3,4,false,1],[3,4,false,0],[3,4,false,1],[3,4,false,0],[4,5,false,1],[4,5,false,0],[4,5,false,1],[4,5,false,0],[4,5,false,1],[4,6,false,0],[4,6,false,1],[4,6,false,0],[4,6,false,1],[4,6,false,0],[6,7,false,1],[6,7,false,0],[6,7,false,1],[6,7,false,0],[6,7,false,1],[7,9,false,0],[7,9,false,1],[7,9,false,0],[7,9,false,1],[7,9,false,0],[9,11,false,1],[9,11,false,0],[9,11,false,1],[9,11,false,0],[9,11,false,1],[11,12,false,0],[11,12,false,1],[11,12,false,0],[11,12,false,1],[11,12,false,0],[12,13,false,1],[12,13,false,0],[12,13,false,1],[12,13,false,0],[12,13,false,1],[13,14,false,0],[13,14,false,1],[13,14,false,0],[13,14,false,1],[13,14,false,0],[14,16,false,1],[14,16,false,0],[14,16,false,1],[14,16,false,0],[14,16,false,1],[15,17,false,0],[15,17,false,1],[15,17,false,0],[15,17,false,1],[15,17,false,0],[14,16,false,1],[14,16,false,1],[14,16,false,1],[16,17,false,0],[16,17,false,1],[16,17,false,1],[16,17,false,0],[18,23,false,1],[18,23,false,0],[18,23,false,1],[18,23,false,0],[18,23,false,1],[22,28,false,0],[22,28,false,1],[22,28,false,0],[22,28,false,1],[22,28,false,0],[18,25,false,1],[18,25,false,0],[18,25,false,1],[26,33,false,0],[26,33,false,1],[26,33,false,0],[26,33,false,1],[26,33,false,0],[32,38,false,1],[32,38,false,0],[32,38,false,1],[32,38,false,0],[32,38,false,1],[38,43,false,0],[38,43,false,1],[38,43,false,0],[38,43,false,1],[38,43,false,0],[39,45,false,1],[39,45,false,0],[39,45,false,1],[39,45,false,0],[39,45,false,1],[44,51,false,1],[44,51,false,0],[44,51,false,1],[44,51,false,0],[50,55,false,1],[50,55,false,0],[50,55,false,1],[50,55,false,0],[50,55,false,1],[55,59,false,0],[55,59,false,1],[55,59,false,0],[55,59,false,0],[55,62,false,1],[55,62,false,0],[55,62,false,1],[55,62,false,0],[55,62,false,1],[60,65,false,1],[60,65,false,0],[60,65,false,1],[65,70,false,1],[65,70,false,0],[65,70,false,1],[65,70,false,1],[70,74,false,0],[70,74,false,1],[70,74,false,0],[70,74,false,1],[70,74,false,0],[66,73,false,1],[66,73,false,1],[66,73,false,0],[66,73,false,1],[71,76,false,1],[71,76,false,0],[76,82,false,1],[76,82,false,0],[76,82,false,1],[82,90,false,0],[82,90,false,1],[82,90,false,0],[82,90,false,1],[82,90,false,0],[7,10,true,1],[7,10,true,0],[7,10,true,1],[7,10,true,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[1,2,false,0],[3,4,false,1],[3,4,false,0],[3,4,false,1],[3,4,false,0],[3,4,false,1],[5,6,false,0],[5,6,false,1],[5,6,false,0],[5,6,false,1],[5,6,false,0],[7,9,false,1],[7,9,false,0],[7,9,false,1],[7,9,false,0],[7,9,false,1],[10,12,false,0],[10,12,false,0],[10,12,false,1],[10,12,false,0],[13,15,false,1],[13,15,false,1],[13,15,false,0],[13,15,false,1],[16,17,false,0],[16,17,false,1],[16,17,false,0],[16,17,false,1],[16,17,false,0],[18,19,false,1],[18,19,false,0],[18,19,false,0],[18,19,false,1],[20,21,false,0],[20,21,false,1],[20,21,false,0],[20,21,false,1],[20,21,false,0],[22,23,false,1],[22,23,false,0],[22,23,false,1],[22,23,false,0],[22,23,false,1],[24,25,false,1],[24,25,false,0],[24,25,false,1],[24,25,false,0],[25,27,false,1],[25,27,false,0],[25,27,false,1],[25,27,false,0],[28,29,false,0],[28,29,false,1],[28,29,false,0],[28,29,false,1],[28,29,false,0],[30,32,false,1],[30,32,false,0],[30,32,false,1],[30,32,false,0],[30,32,false,1],[33,35,false,0],[33,35,false,1],[33,35,false,1],[33,35,false,0],[33,35,false,1],[33,35,false,0],[33,35,false,1],[33,35,false,0],[33,35,false,1],[36,38,false,0],[36,38,false,1],[36,38,false,1],[36,38,false,0],[39,40,false,1],[39,40,false,0],[39,40,false,0],[39,40,false,1],[41,43,false,0],[41,43,false,1],[41,43,false,0],[41,43,false,1],[41,43,false,0],[42,44,false,0],[42,44,false,1],[42,44,false,0],[42,44,false,1],[45,47,false,0],[45,47,false,1],[45,47,false,0],[45,47,false,1],[45,47,false,0],[48,50,false,1],[48,50,false,0],[48,50,false,1],[48,50,false,0],[48,50,false,1],[51,53,false,1],[51,53,false,0],[51,53,false,1],[51,53,false,0],[51,54,false,1],[51,54,false,1],[51,54,false,0],[51,54,false,1],[55,57,false,0],[55,57,false,1],[55,57,false,0],[55,57,false,1],[55,57,false,0],[58,60,false,1],[58,60,false,0],[58,60,false,1],[58,60,false,0],[61,63,false,0],[61,63,false,1],[61,63,false,0],[61,63,false,1],[61,63,false,0],[60,63,false,1],[60,63,false,0],[60,63,false,1],[60,63,false,0],[60,63,false,1],[64,67,false,0],[64,67,false,1],[64,67,false,0],[64,67,false,1],[68,71,false,1],[68,71,false,0],[68,71,false,1],[68,71,false,0],[68,71,false,1],[72,74,false,0],[72,74,false,1],[72,74,false,0],[72,74,false,0],[70,74,false,1],[70,74,false,0],[70,74,false,1],[70,74,false,0],[75,79,false,0],[75,79,false,1],[75,79,false,0],[75,79,false,1],[75,79,false,0],[80,84,false,1],[80,84,false,0],[80,84,false,1],[80,84,false,0],[80,84,false,1],[85,90,false,1],[85,90,false,0],[85,90,false,1],[85,90,false,0],[1,1,false,1],[1,1,false,0],[1,1,false,0],[1,1,false,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[1,2,false,1],[1,2,false,0],[2,2,false,1],[2,2,false,0],[2,2,false,1],[2,2,false,0],[2,2,false,1],[2,2,false,1],[2,2,false,0],[2,2,false,1],[2,2,false,0],[3,3,false,1],[3,3,false,0],[3,3,false,1],[3,3,false,1],[3,4,false,0],[3,4,false,1],[3,4,false,0],[3,4,false,1],[3,4,false,0],[4,4,false,0],[4,4,false,1],[4,4,false,0],[4,4,false,1],[5,5,false,0],[5,5,false,1],[5,5,false,0],[5,5,false,1],[5,5,false,0],[6,7,false,1],[6,7,false,0],[6,7,false,0],[6,7,false,1],[8,9,false,0],[8,9,false,1],[8,9,false,0],[8,9,false,1],[8,9,false,0],[9,10,false,1],[9,10,false,0],[9,10,false,1],[9,10,false,0],[9,10,false,1],[11,12,false,0],[11,12,false,1],[11,12,false,1],[11,12,false,0],[13,13,false,1],[13,13,false,0],[13,13,false,1],[13,13,false,0],[13,13,false,1],[13,14,false,0],[13,14,false,1],[13,14,false,1],[13,14,false,0],[14,15,false,1],[14,15,false,0],[14,15,false,1],[14,15,false,0],[14,15,false,1],[15,15,false,0],[15,15,false,0],[15,15,false,1],[15,15,false,0],[16,16,false,1],[16,16,false,0],[16,16,false,1],[16,16,false,0],[16,16,false,1],[16,16,false,0],[16,16,false,1],[16,16,false,0],[16,16,false,1],[16,16,false,0],[17,17,false,0],[17,17,false,1],[17,17,false,0],[17,17,false,1],[17,17,false,0],[17,17,false,1],[17,17,false,1],[17,17,false,0],[18,20,false,1],[18,20,false,0],[18,20,false,1],[18,20,false,0],[18,20,false,1],[21,24,false,0],[21,24,false,1],[21,24,false,0],[21,24,false,0],[25,27,false,1],[25,27,false,1],[25,27,false,0],[25,27,false,1],[28,30,false,0],[28,30,false,1],[28,30,false,0],[28,30,false,1],[28,30,false,0],[31,34,false,1],[31,34,false,1],[31,34,false,0],[31,34,false,1],[35,38,false,0],[35,38,false,0],[35,38,false,1],[35,38,false,0],[39,44,false,1],[39,44,false,0],[39,44,false,1],[39,44,false,0],[39,44,false,1],[45,48,false,0],[45,48,false,1],[45,48,false,0],[45,48,false,1],[45,48,false,0],[49,52,false,1],[49,52,false,0],[49,52,false,1],[49,52,false,1],[53,56,false,0],[53,56,false,1],[53,56,false,0],[53,56,false,1],[53,56,false,0],[57,60,false,1],[57,60,false,0],[57,60,false,1],[57,60,false,0],[61,64,false,0],[61,64,false,1],[61,64,false,0],[61,64,false,1],[61,64,false,0],[65,70,false,1],[65,70,false,0],[65,70,false,1],[65,70,false,0],[65,70,false,1],[71,76,false,0],[71,76,false,1],[71,76,false,0],[71,76,false,1],[71,76,false,0],[77,82,false,0],[77,82,false,1],[77,82,false,0],[77,82,false,1],[83,90,false,1],[83,90,false,0],[83,90,false,1],[83,90,false,0],[21,24,false,1],[21,24,false,1],[21,24,false,0],[21,24,false,1],[32,37,false,0],[32,37,false,1],[32,37,false,0],[32,37,false,1],[32,37,false,0],[47,53,false,1],[47,53,false,0],[47,53,false,1],[47,53,false,0],[47,53,false,1],[65,72,false,0],[65,72,false,1],[65,72,false,0],[65,72,false,0],[3,3,false,1],[3,3,false,0],[3,3,false,0],[3,3,false,1],[3,4,false,0],[3,4,false,1],[3,4,false,0],[3,4,false,1],[3,4,false,0],[4,4,false,1],[4,4,false,0],[4,4,false,1],[4,4,false,1],[5,5,false,0],[5,5,false,1],[5,5,false,0],[5,5,false,1],[5,5,false,0],[6,7,false,0],[6,7,false,1],[6,7,false,0],[6,7,false,1],[7,9,false,1],[7,9,false,0],[7,9,false,1],[7,9,false,0],[9,11,false,1],[9,11,false,0],[9,11,false,1],[9,11,false,0],[9,11,false,1],[11,12,false,0],[11,12,false,1],[11,12,false,0],[11,12,false,1],[11,12,false,0],[13,13,false,1],[13,13,false,0],[13,13,false,1],[13,13,false,0],[13,13,false,1],[13,14,false,0],[13,14,false,1],[13,14,false,0],[13,14,false,1],[13,14,false,0],[14,15,false,1],[14,15,false,0],[14,15,false,1],[14,15,false,0],[15,15,false,1],[15,15,false,0],[15,15,false,1],[15,15,false,0],[16,16,false,1],[16,16,false,0],[16,16,false,1],[16,16,false,0],[16,17,false,0],[16,17,false,1],[16,17,false,0],[16,17,false,1],[16,17,false,0],[16,17,false,1],[16,17,false,0],[16,17,false,1],[16,17,false,1],[17,17,false,0],[17,17,false,1],[17,17,false,0],[17,17,false,1],[17,17,false,0],[18,20,false,1],[18,20,false,0],[18,20,false,1],[18,20,false,1],[21,23,false,0],[21,23,false,1],[21,23,false,0],[21,23,false,1],[21,23,false,0],[24,27,false,1],[24,27,false,1],[24,27,false,0],[24,27,false,1],[28,31,false,1],[28,31,false,0],[28,31,false,1],[28,31,false,0],[28,31,false,1],[31,34,false,1],[31,34,false,0],[31,34,false,1],[31,34,false,0],[31,34,false,1],[35,38,false,0],[35,38,false,1],[35,38,false,0],[35,38,false,1],[35,38,false,0],[39,44,false,0],[39,44,false,1],[39,44,false,0],[39,44,false,1],[45,48,false,1],[45,48,false,0],[45,48,false,1],[45,48,false,0],[49,52,false,1],[49,52,false,0],[49,52,false,1],[49,52,false,0],[49,52,false,1],[53,56,false,0],[53,56,false,1],[53,56,false,0],[53,56,false,1],[53,56,false,0],[57,60,false,0],[57,60,false,1],[57,60,false,1],[57,60,false,0],[61,64,false,1],[61,64,false,0],[61,64,false,0],[61,64,false,1],[65,70,false,1],[65,70,false,0],[65,70,false,1],[65,70,false,0],[65,70,false,1],[71,76,false,0],[71,76,false,1],[71,76,false,1],[71,76,false,0],[77,82,false,1],[77,82,false,0],[77,82,false,1],[77,82,false,0],[77,82,false,1],[83,90,false,0],[83,90,false,0],[83,90,false,1],[83,90,false,0],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,1],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[3,5,false,0],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,1],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[6,12,false,0],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,1],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[13,17,false,0],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,1],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[18,23,false,0],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,1],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[24,31,false,0],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,1],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[32,40,false,0],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,1],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[41,52,false,0],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,1],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[53,64,false,0],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,1],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0],[65,90,false,0]]
-const parts=['Interview','Clinical skills','Vital signs','Pain & meds','Screening','Measurements','Orthostatics','Priority','Handoff']
-const sessions=['Full visit','Interview & intake','Clinical skills only','Vital signs only','Pain & medications','Screening only','Pediatric growth','Orthostatic BP','Adult measurements & BMI','Faces, pain location & medications','36,000 numbered visits','Clinic shifts','Urgent care · 36,000 cases','Menstrual history & LMP','Pregnancy & due dates','All 72,000 visits · shuffled','Multiple concerns & pain sites']
+// Course-specific lab sheet. Reported tenths are stored as integers so cutoffs
+// are tested at the precision shown to the player. A null endpoint is unbounded.
+const labMode15=17,labStep15=9
+const labSections15=['Complete blood count','Glucose & A1c','Lipid panel']
+const labProfiles15=['All 11 tests',...labSections15]
+const labTests15=[
+ // Name, panel, unit, divisor, low, high, sample min/max, reporting step, clear margin, study note
+ ['Hemoglobin',0,'g/dL',10,[140,120],[180,160],104,193,1,6,'The oxygen-carrying protein in red blood cells.'],
+ ['Hematocrit',0,'%',1,[42,37],[50,47],32,55,1,2,'The percentage of blood volume occupied by red blood cells.'],
+ ['WBC count',0,'/mm³',1,4000,11000,2900,15300,100,900,'White blood cells help the body respond to infection.'],
+ ['RBC count',0,'million/µL',10,42,59,35,63,1,3,'The number of red blood cells in a microliter of blood.'],
+ ['Platelets',0,'/mm³',1,150000,450000,103000,531000,1000,31000,'Platelets help form clots to control bleeding.'],
+ ['Fasting glucose',1,'mg/dL',1,70,99,62,138,1,5,'Blood glucose at the time of a fasting draw.'],
+ ['HbA1c',1,'%',10,40,56,37,69,1,3,'Reflects average blood glucose over about three months.'],
+ ['Total cholesterol',2,'mg/dL',1,null,200,134,263,1,10,'The total cholesterol carried in blood.'],
+ ['LDL',2,'mg/dL',1,null,100,61,168,1,10,'Cholesterol carried by low-density lipoproteins.'],
+ ['HDL',2,'mg/dL',1,[40,50],null,29,82,1,5,'Cholesterol carried by high-density lipoproteins.'],
+ ['Triglycerides',2,'mg/dL',1,null,150,55,302,1,18,'A type of fat measured in a lipid panel.']
+]
+const labMetricStart15=30
+function labRule15(index,sex){
+ const [title,panel,unit,divisor,a,b,min,max,step,margin,note]=labTests15[index]
+ const bound=x=>Array.isArray(x)?x[sex]:x
+ const low=bound(a),high=bound(b)
+ return {index,title,panel,unit,divisor,low,high,min,max,step,margin,note,bySex:Array.isArray(a)||Array.isArray(b)}
+}
+function labBand15(rule,value){
+ const {low,high}=rule
+ if(low===null)return value<high?0:1
+ if(high===null)return value>low?0:-1
+ return value<low?-1:value>high?1:0
+}
+const labNumber15=(r,v)=>r.divisor===10?(v/10).toFixed(1):v.toLocaleString('en-US')
+const labWithUnit15=(r,n)=>n+(['%','/mm³'].includes(r.unit)?'':' ')+r.unit
+const labReading15=q=>labWithUnit15(q,labNumber15(q,q.value))
+function labRange15(r){
+ const n=v=>labNumber15(r,v)
+ return labWithUnit15(r,r.low===null?'< '+n(r.high):r.high===null?'> '+n(r.low):n(r.low)+'–'+n(r.high))
+}
+function labQuestion15(rule,value,sex){
+ const {index,title,panel,unit,divisor,low,high,bySex}=rule
+ const band=labBand15(rule,value),target=labRange15(rule)
+ const group=bySex?(sex?'Female':'Male')+' study range':'Study range'
+ const why=group+' · '+target+'. '+(low===null?'The upper limit is excluded.':high===null?'The lower limit is excluded.':'Both endpoints are included.')
+ return {...pickQ('l'+index,title,['In range','Out of range'],Number(band!==0),why),
+  index,panel,unit,divisor,low,high,bySex,value,band}
+}
+function simulatedBlood15(c){
+ // Use a separate deterministic stream. Charting, replay and regeneration of a
+ // numbered visit all use the same draw without perturbing other case features.
+ const rnd=chartRandom11(c,'fasting-labs-v1')
+ const roll=n=>Math.floor(rnd()*n),one=a=>a[roll(a.length)]
+ const rules=labTests15.map((_,i)=>labRule15(i,+faces[c.pic][3]))
+ const difficulty=c.level||0
+ const near=i=>difficulty===2||difficulty===0&&rnd()<(i===7?.32:.23)
+ function draw(i,tight=near(i)){
+  const r=rules[i],{low,high,min,max,step,margin}=r
+  if(tight)return one([low,high].filter(x=>x!==null))+one([-1,0,0,1])*step
+  const intervals=[]
+  const first=low===null?min:low+margin,last=high===null?max:high-margin
+  if(first<=last)intervals.push([first,last],[first,last])
+  if(low!==null&&min<=low-margin)intervals.push([min,low-margin])
+  if(high!==null&&high+margin<=max)intervals.push([high+margin,max])
+  const [a,b]=one(intervals)
+  return a+roll(Math.floor((b-a)/step)+1)*step
+ }
+ // Keep the red-cell indices and the components of each lipid panel coherent.
+ const red=[]
+ for(let attempt=0;attempt<160;attempt++){
+  const hgb=draw(0),hct=draw(1),rbc=draw(3)
+  const concentration=hgb*10/hct,cellVolume=hct*100/rbc
+  if(concentration>=30&&concentration<=36.5&&cellVolume>=77&&cellVolume<=103){
+   red.push(hgb,hct,rbc);break
+  }
+ }
+ if(!red.length){
+  const hct=draw(1)
+  red.push(hct*3,hct,Math.round(hct*100/89))
+ }
+ let glucose=draw(5),a1c=draw(6)
+ for(let attempt=0;attempt<18&&((glucose>=113&&a1c<54)||(glucose<75&&a1c>58)||(a1c<42&&glucose>98));attempt++)a1c=draw(6)
+ let total,ldl,hdl,tg
+ for(let attempt=0;attempt<80;attempt++){
+  ldl=draw(8);hdl=draw(9);tg=draw(10)
+  if(rnd()<.5){
+   total=draw(7)
+   ldl=total-hdl-Math.round(tg/5)
+  }else total=ldl+hdl+Math.round(tg/5)
+  if(ldl<48||ldl>195||total<120||total>290)continue
+  if(difficulty===1&&(Math.abs(total-200)<10||Math.abs(ldl-100)<10))continue
+  break
+ }
+ const values=[red[0],red[1],draw(2),red[2],draw(4),glucose,a1c,total,ldl,hdl,tg]
+ return {date:dateShift(c.visit,-1-roll(6)),questions:rules.map((r,i)=>labQuestion15(r,values[i],+faces[c.pic][3]))}
+}
+function prepareLabs15(c,panel=0){
+ if(!c?.plan||c.retry||c.labs15||years(c)<16||monthAge(c)<192||!c.plan.length)return
+ const solo=c.plan.length===1&&c.plan[0]===labStep15
+ if(!solo&&(c.plan.length===1||!c.plan.includes(2)||over(c)))return
+ const report=simulatedBlood15(c)
+ if(solo&&panel>=1&&panel<=3)report.questions=report.questions.filter(q=>q.panel===panel-1)
+ c.labs15=report
+ if(!c.plan.includes(labStep15))c.plan.push(labStep15)
+}
+
+const parts=['Interview','Clinical skills','Vital signs','Pain & meds','Screening','Measurements','Orthostatics','Priority','Handoff','Lab results']
+const sessions=['Full visit','Interview & intake','Clinical skills only','Vital signs only','Pain & medications','Screening only','Pediatric growth','Orthostatic BP','Adult measurements & BMI','Faces, pain location & medications','36,000 numbered visits','Clinic shifts','Urgent care · 36,000 cases','Menstrual history & LMP','Pregnancy & due dates','All 72,000 visits · shuffled','Multiple concerns & pain sites','Lab results only · 16+']
 const modes=['All five vital signs','CCMA tables only',...VITALS]
 const schemes=['CCMA 3.0 · Updated','Legacy · Prehypertension','Age ranges · Table 3.9']
 const stages=['Hypotension','Normal','Elevated','Stage 1 hypertension','Stage 2 hypertension','Hypertensive crisis']
@@ -6693,6 +6893,7 @@ function chartQuestions(c,phase){
  if(phase===1)return [...(c.context?[c.context.q]:[]),...c.skills,...(c.traces||[]).flatMap(t=>t.qs)]
  if(phase===3)return intakeQs(c)
  if(phase===4)return c.screens.flatMap(t=>t.qs)
+ if(phase===labStep15)return c.labs15?.questions||[]
  if(phase===5)return measureQs(c)
  if(phase===7)return c.urgent.act
  if(phase===8)return c.urgent.qs
@@ -6710,8 +6911,8 @@ const over=c=>c.plan.every(p=>checked(c,p))
 const details=c=>c.plan.flatMap(p=>asked(c,p))
 const scoreFor=(c,qs)=>qs.filter(q=>got(c,q)).length
 const wrongFor=c=>details(c).filter(q=>!got(c,q)).map(q=>q.id)
-const metricNames=[...categories.slice(0,5),...skillNames,...VITALS,'Pain assessment','Medication reconciliation','Screening','Growth measurements','Orthostatic BP','Pulse documentation','Respiratory documentation','Measurement conditions','Urgent response','Clinician handoff',...categories.slice(5,8),'Conversation choices',categories[8]]
-const bucket=(c,q)=>q.chat?28:q.id[0]==='u'?23:q.id[0]==='h'?24:q.id[0]==='f'?22:q.id[0]==='i'?(q.correct===8?29:q.correct>4?20+q.correct:q.correct):q.id.startsWith('r')?20+(Number(q.id[1])>=3):'pmzgo'.includes(q.id[0])?15+'pmzgo'.indexOf(q.id[0]):(q.id[0]==='s'?5:10)+Number(q.id[1])
+const metricNames=[...categories.slice(0,5),...skillNames,...VITALS,'Pain assessment','Medication reconciliation','Screening','Growth measurements','Orthostatic BP','Pulse documentation','Respiratory documentation','Measurement conditions','Urgent response','Clinician handoff',...categories.slice(5,8),'Conversation choices',categories[8],...labTests15.map(row=>row[0])]
+const bucket=(c,q)=>q.id[0]==='l'?labMetricStart15+q.index:q.chat?28:q.id[0]==='u'?23:q.id[0]==='h'?24:q.id[0]==='f'?22:q.id[0]==='i'?(q.correct===8?29:q.correct>4?20+q.correct:q.correct):q.id.startsWith('r')?20+(Number(q.id[1])>=3):'pmzgo'.includes(q.id[0])?15+'pmzgo'.indexOf(q.id[0]):(q.id[0]==='s'?5:10)+Number(q.id[1])
 const blankStats=()=>({total:0,correct:0,cases:0,perfect:0,streak:0,best:0,by:metricNames.map(()=>[0,0]),byAge:groups.map(()=>[0,0]),misses:[]})
 function drawFace(s,g,age,needF=false){
  const matches=faces.map(([min,max,months],i)=>(!needF||faces[i][3])&&(!s.original||i<666)&&(!s.numbered||i<990)&&months===(g===0)&&min<=age&&age<=max?i:-1).filter(n=>n>=0)
@@ -6721,6 +6922,7 @@ function drawFace(s,g,age,needF=false){
 }
 const supported=(session,focus=0)=>{
  const all=groups.map((_,i)=>i)
+ if(session===labMode15)return [5,6,7]
  if(session===5&&focus>=8)return focus===8?[4,5,6]:[6]
  return session===16?[3,4,5,6,7]:session===cycleMode?[4,5,6]:session===maternalMode?[6]:session===9?[2,3,4,5]:session===6?all.slice(0,6):[7,8].includes(session)?[6,7]:session!==5?all:focus===7?[3]:focus===6?[7]:focus===3?[4,5,6]:focus===4?[3,4,5,6]:[3,4,5,6,7]
 }
@@ -6790,10 +6992,11 @@ function assemble(s,first=false,number=0){
  if(number&&faces[c.pic][3]&&years(c)>=12&&years(c)<=58){c.ob={type:pick(years(c)>=53?['menopause','surgery','decline']:years(c)<14?['pre','regular','decline']:['regular','regular','irregular','suppressed','unknown','decline'])};addOB(c)}
  const talk=[0,3,...(c.screens.length?[4]:[])]
  const full=[...talk,5,1,...(c.ortho?[6]:[]),2]
- c.plan=[full,talk,[1],[2],[3],[4],[5],[6],[5],[3],full][session]
+ c.plan=session===labMode15?[labStep15]:[full,talk,[1],[2],[3],[4],[5],[6],[5],[3],full][session]
  if(c.multiFocus)c.plan=talk
  if(focused)c.plan=screenDrill?[4]:full
  if(c.urgent)c.plan=[7,...full,8]
+ prepareLabs15(c,session===labMode15?s.labPanel15:0)
  prepareBMI14(c)
  deepenVisit(c,scene,first)
  initializeVoices(c,first)
@@ -7103,7 +7306,7 @@ try{
 beginCareer(s)
 for(const c of [s.c,s.shiftHold,s.held,s.parked?.c]){continueConversation(c);readyDialogue(c);prepareIntake(c);initializeVoices(c,c?.shift?.day===1&&c?.n===1)}
 for(const c of [s.c,s.shiftHold,s.held,s.parked?.c])if(c&&!over(c)&&!c.retry)setArrival12(c)
-for(const c of [s.c,s.held,s.shiftHold,s.parked?.c,s.parked?.held])prepareBMI14(c)
+for(const c of [s.c,s.held,s.shiftHold,s.parked?.c,s.parked?.held]){prepareBMI14(c);prepareLabs15(c)}
 while(s.stats.by.length<metricNames.length)s.stats.by.push([0,0])
 function save(){
  try{localStorage.setItem(stored,JSON.stringify(s));canSave=true}
@@ -7263,9 +7466,91 @@ function vitals(c){
  ${c.urgent?.priority?'<div class="helper">The clinical team has taken over. Review the supplied observations against the usual resting references for study.</div>':!checked(c)?'<div class="helper">'+(qs.some(q=>q.id==='v0')?info+' ':'')+(c.ortho?'BP and pulse are the supine baseline. ':'')+'Readings are at rest on room air.</div>':''}
  ${c.context?arrivalReview(c):''}${qs.map(q=>vitalRow(c,q)).join('')}${actions(c)}</section>`
 }
+// Lab exercises reuse visit grading, the existing vital-sign gauge and the EHR.
+const labNote15='Use the simulator’s study ranges for this exercise. Clinical labs and pediatric guidelines use different reference intervals.'
+function labGroups15(qs,renderGroup){
+ return labSections15.map((title,panel)=>{
+  const group=qs.filter(q=>q.panel===panel)
+  return group.length?renderGroup(title,group,panel):''
+ }).join('')
+}
+function labGauge15(q){
+ const {low,high,value}=q
+ const n=x=>labNumber15(q,x)
+ const range=esc(labRange15(q))
+ const first=low===null,second=high===null
+ let names=['Low','In range','High'],colors=[0,1,3],cuts=[low,high+1],index=q.band+1
+ let labels
+ if(first){
+   names=['In range','Outside'];colors=[1,3];cuts=[high];index=q.correct
+   labels=['&lt; '+n(high),'≥ '+n(high)]
+ }else if(second){
+   names=['Outside','In range'];colors=[0,1];cuts=[low+1];index=1-q.correct
+   labels=['≤ '+n(low),'&gt; '+n(low)]
+ }else labels=['&lt; '+n(low),n(low)+'–'+n(high),'&gt; '+n(high)]
+ const scale=labTests15[q.index],pad=Math.max(1,Math.ceil((scale[7]-scale[6])*.07))
+ const lo=Math.min(scale[6],value-pad)-.5,hi=Math.max(scale[7],value+pad)+.5
+ return `<div class="labBand15"><span>${q.bySex?'Patient reference':'Reference'} <b>${range}</b></span>${strip(q.title,value,q.unit,lo,hi,cuts,names,colors,index,n,labels)}</div>`
+}
+function labLine15(c,q,done){
+ const name=esc(q.title),reading=labReading15(q)
+ if(done){
+  const right=got(c,q)
+  return `<div class="labReview15"><div><b>${name}</b>
+  <span class="mark${right?'':' wrong'}">${icon(right?'check':'cross')}${right?'Correct':'Incorrect'} · You chose ${esc(labelValue(q,c.answers[q.id]).toLowerCase())}</span></div>
+  ${labGauge15(q)}</div>`
+ }
+ return `<div id="field${q.id}" class="labLine15">
+ <div class="labValue15"><b>${name}</b><span>${labNumber15(q,q.value)}<small>${q.unit}</small></span></div>
+ ${opts(c,{...q,title:q.title+' · '+reading})}</div>`
+}
+function labView15(c){
+ const done=checked(c),qs=asked(c)
+ const head=done?'Lab review':'Lab results'
+ const intro=done?'Compare each result with the marked range. The outlined band contains the patient’s value.':'Mark each result in range or out of range. Use the study ranges for this patient.'
+ const panels=labGroups15(qs,(title,rows,i)=>`<section class="labPanel15" aria-label="${esc(title)}">
+ <h3>${icon(['blood15','drop15','lipid15'][i])}${title}<span>${done?scoreFor(c,rows)+' of '+rows.length+' correct':rows.length+' '+(rows.length===1?'result':'results')}</span></h3>
+ ${rows.map(q=>labLine15(c,q,done)).join('')}</section>`)
+ const context=`<div class="labOrder15">${icon('tube15')}<div><b>Fasting blood sample</b><span>Collected ${displayDate(c.labs15.date)} · ${human(c)}</span></div>
+ <button type="button" class="link" data-record="labs">View in EHR</button></div>`
+ const keys=done?'':'<div class="labKeys15">First unanswered result · <kbd>I</kbd> In range <kbd>O</kbd> Out of range</div>'
+ const notice=`<p class="labFoot15">${labNote15}</p>`
+ return activity(c,head,intro,`<div class="labSheet15">${context}${panels}${keys}${notice}</div>`)
+}
+function labEHR15(c){
+ if(!c.labs15)return ''
+ const done=checked(c,labStep15),qs=asked(c,labStep15)
+ const title=done?'Reviewed':'Pending review'
+ const context=`<div class="ehrLabInfo15"><b>Fasting blood sample</b><div>${displayDate(c.labs15.date)} · ${title}</div></div>`
+ return context+labGroups15(qs,(section,rows)=>`<section class="ehrLabs15"><h4>${esc(section)}</h4>${rows.map(q=>{
+  const flag=q.band===0?'In range':q.low===null?'At or above limit':q.high===null?'At or below limit':q.band<0?'Low':'High'
+  const recorded=answered(c,q.id)?'Your entry · '+labelValue(q,c.answers[q.id]):'Awaiting entry'
+  return `<div class="ehrLabRow15"><div><span>${q.title}</span><strong>${labReading15(q)}</strong></div>
+   ${done?`<div><small>Ref. ${esc(labRange15(q))}</small><b class="${q.band?'flagged15':''}">${flag}</b></div>`:`<small>${recorded}</small>`}</div>`
+ }).join('')}</section>`)
+}
+function guideLabs15(){
+ const rules=labTests15.map((_,index)=>labRule15(index,0))
+ const rows=labGroups15(rules,(title,tests)=>`<section class="card panel labGuide15"><h2>${title}</h2><dl>${tests.map(r=>{
+  const targets=r.bySex?'Male '+esc(labRange15(r))+'<br>Female '+esc(labRange15(labRule15(r.index,1))):esc(labRange15(r))
+  return `<div><dt>${r.title}<span>${r.note}</span></dt><dd>${targets}</dd></div>`
+ }).join('')}</dl></section>`)
+ return `<section class="card panel labIntro15"><h2>Lab reference ranges</h2>
+ <p>These exercises use blood test results for patients aged 16 and older. A dash includes both endpoints. A strict less-than or greater-than sign excludes the listed value.</p>
+ <p>For example, fasting glucose of 99 mg/dL is in range. LDL of 100 mg/dL is outside the study target of less than 100 mg/dL.</p>
+ <p>${labNote15} In practice, check the reference interval on the report.</p>
+ <button type="button" class="primary" data-do="practiceLabs15">Practice lab results</button></section>`+rows
+}
+function practiceLabs15(){
+ setup()
+ $('#session').value=String(labMode15)
+ $('#session').onchange()
+ $('#labPanel15').focus()
+}
+
 function simulator(){
  const c=s.c
- app.innerHTML=head(c)+[intake,decisions,vitals,painAndMeds,screens,growthView,orthostatic,urgentView,urgentView][c.phase](c)+`<div class="bottom"><span>${c.mode===1&&c.phase===2?'CCMA tables':'NHA CCMA 3.0 + supplemental references'} · <button class="link" data-page="guide">See sources</button></span>
+ app.innerHTML=head(c)+[intake,decisions,vitals,painAndMeds,screens,growthView,orthostatic,urgentView,urgentView,labView15][c.phase](c)+`<div class="bottom"><span>${c.phase===labStep15?'Lab study ranges':c.mode===1&&c.phase===2?'CCMA tables':'NHA CCMA 3.0 + supplemental references'} · <button class="link" data-page="guide">See sources</button></span>
  <button class="link" data-do="setup">Practice settings</button></div>`
  if($('#ages'))lockAges($('#ages'),s.session,s.focus)
 }
@@ -8004,6 +8289,7 @@ function questionSummary(c,q){
   return (c.chat?'“'+interviewQuestion(c,c.talk.find(e=>e.lines.includes(f)))+'”  ':'')+f.speaker+' · '+f.text
  }
  if(code==='p'&&c.painMore?.length)return 'Pain site '+(1+Number(q.id.split('_')[1]||0))+' · '+q.title
+ if(code==='l')return q.title+' · '+labReading15(q)+' · Reference '+labRange15(q)
  if(code==='f')return c.context.note+' '+q.title
  if(code==='s')return skillNames[idx]+' · '+q.prompt
  if(code==='v')return VITALS[idx]+' · '+read(c,idx)+' '+unit(idx)
@@ -8187,9 +8473,13 @@ tablet.setAttribute('aria-label','Simulated electronic health record')
 desk.appendChild(tablet)
 const tabInfo=[
  ['summary','Summary','home'],['visits','Visits','date'],['patient','Patient','people'],['meds','Meds','med'],['vaccines','Vaccines','vax'],
- ['notes','Notes','file'],['screen','Screens','clip'],['vitals','Vitals','streak'],['billing','Billing','job'],['review','Review','check']
+ ['notes','Notes','file'],['screen','Screens','clip'],['vitals','Vitals','streak'],['labs','Labs','tube15'],['billing','Billing','job'],['review','Review','check']
 ]
 Object.assign(paths,{
+ tube15:'<path d="M8 3h8M9 3v14a3 3 0 0 0 6 0V3M9 10h6M10 6h2M10 8h1"/><path d="M10 13h4v4a2 2 0 0 1-4 0z" fill="currentColor" stroke="none"/>',
+ blood15:'<circle cx="8" cy="8" r="5"/><circle cx="17" cy="15" r="4.5"/><circle cx="6" cy="18" r="2.4"/><path d="M6 8q2-2 4 0m5 7q2 2 4 0"/>',
+ drop15:'<path d="M12 2C9 7 5 10 5 14a7 7 0 1 0 14 0c0-4-4-7-7-12ZM9 14a3 3 0 0 0 3 3"/>',
+ lipid15:'<circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="2"/><circle cx="14.5" cy="15" r="2.5"/><circle cx="15.5" cy="8" r="1"/>',
  vax:'<path d="m5 14 5 5 9-9-5-5-9 9Zm8-10 7 7M16 3l5 5m-3-3-2 2M8 17l-5 5m5-10 2 2m1-5 2 2"/>',
  history:'<circle cx="10" cy="10" r="6.5"/><path d="m15 15 5.5 5.5"/>',
  turn:'<rect x="5" y="6" width="14" height="12" rx="2"/><path d="M2 10V3h7m-3-2 3 2-3 3M22 14v7h-7m3 2-3-2 3-3"/>',
@@ -8247,6 +8537,7 @@ function ehrContent(c){
   const emp=box('Measurements',measures)+growthRecord(c),vitals=box(c.urgent?.priority?'Team observations':'Resting vitals',data),examBox=box('Sites & observations',methods+exam)
   content=(c.phase===5?emp+vitals+examBox:c.phase===1?examBox+vitals+emp:vitals+examBox+emp)+((reached(1)||reached(2))?conditionsRecord(c):'')+(c.ortho?box('Positional readings',posture):'')+pain
  }
+ if(chartTab==='labs')content=labEHR15(c)
  if(chartTab==='billing')content=`<div class="coverage"><div><b>${r.insurer}</b><span>${r.insurance?'Active':'Self-pay'}</span></div>${r.plan}<small>${r.insurance?'Member '+r.code+' · Group '+r.group:'No insurance on file'}</small></div>`+
  box('Coverage',pairRow('Type',r.coverage)+pairRow('Guarantor',r.subscriber)+(r.insurance?pairRow('Subscriber',r.subscriber)+pairRow('Relationship',c.parent?'Dependent child':'Self')+pairRow('Plan deductible',money(r.deductible))+pairRow('Office copay',money(r.copay)):pairRow('Arrangement','Sliding fee assessment')))+
  box('Patient account',pairRow('Previous balance',money(r.balance))+pairRow('Copay today',money(r.copay))+pairRow('Paid today',money(r.paid))+pairRow('Due at check-in',money(r.balance+r.copay-r.paid)))+
@@ -8261,7 +8552,7 @@ function ehrContent(c){
  <button data-ehr="zoom" title="${largeTablet?'Restore size':'Enlarge EHR'}" aria-label="${largeTablet?'Restore size':'Enlarge EHR'}">${icon('wide')}</button>
  <button data-ehr="close" aria-label="Minimize EHR" title="Minimize EHR">${icon('minimize')}</button></div></div>
  <div class="ehrPatient"><img src="${art[c.pic]}" alt=""><div><strong>${esc(c.name)}</strong><div>${human(c)} · DOB ${displayDate(c.dob)}</div><small>${ident} · Case ${num(c.n)}${c.number?' · '+archiveNumber(c):''}${viewingCase?' · Archived':''}</small></div>${back}</div>
- <div class="ehrWork"><div class="ehrTabs">${tabInfo.map(([id,label,ico])=>`<button data-ehr="${id}" aria-pressed="${chartTab===id}">${icon(id==='vitals'?'wave':ico)}${label}</button>`).join('')}</div>
+ <div class="ehrWork"><div class="ehrTabs">${tabInfo.filter(([id])=>id!=='labs'||c.labs15&&reached(labStep15)).map(([id,label,ico])=>`<button data-ehr="${id}" aria-pressed="${chartTab===id}">${icon(id==='vitals'?'wave':ico)}${label}</button>`).join('')}</div>
  <div class="ehrBody" tabindex="0" aria-label="Chart details">${content}</div></div>
  <div class="ehrFooter">${viewingCase?'Archived visit':'Simulated EHR'} · Fictional records only</div>`
 }
@@ -8275,7 +8566,7 @@ function updateTablet(refresh=false){
  const c=s.c,key=String(c.n)+'-'+c.phase+'-'+!!c.retry
  if(!c.registry)registration(c)
  if(currentEncounter!==key){
-  chartTab=['summary','vitals','vitals','meds','screen','vitals','vitals','summary','notes'][c.phase]
+  chartTab=['summary','vitals','vitals','meds','screen','vitals','vitals','summary','notes','labs'][c.phase]
   vaccineFilter11='all';selectedVisit=-1;currentEncounter=key;refresh=true;viewingCase=null;reviewFilter='all'
  }
  if(!tablet.firstChild)tablet.innerHTML=`<button class="ehrToggle" data-ehr="open" aria-controls="ehrScreen" aria-label="Open EHR" aria-expanded="false">${icon('clip')}<span>EHR</span></button><div id="ehrScreen"></div>`
@@ -8411,6 +8702,10 @@ function skillsGuide(){
 }
 function references(){
  const ref=[
+ ['https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/','MedlinePlus · Reference intervals','Why the reporting lab’s reference range matters.'],
+ ['https://medlineplus.gov/lab-tests/complete-blood-count-cbc/','MedlinePlus · Complete blood count','What each component measures.'],
+ ['https://www.cdc.gov/diabetes/diabetes-testing/','CDC · Blood glucose and A1c','Fasting glucose and longer-term averages.'],
+ ['https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html','MedlinePlus · Cholesterol levels','Age-specific lipid targets, including those for teens.'],
  ...extraStudy,
  ['https://www.ncbi.nlm.nih.gov/books/NBK534249/','NCBI · Medical history','Focused histories and symptom review. The simulated clinic chooses which items appear on an intake form.'],
  ['https://www.aafp.org/fpm/2015/1100/p34','AAFP · Pre-visit planning','Patient questionnaires before the visit.'],
@@ -8447,27 +8742,27 @@ function references(){
  ['https://www.ncbi.nlm.nih.gov/books/NBK593193/table/ch1survey.T.normal_temperature_ranges19/','Open RN · Table 1.3','Adult tympanic and temporal artery scanner intervals.'],
  ['https://pubmed.ncbi.nlm.nih.gov/11606822/','Newman and Martin, Transfusion','Study of drinks and chewing gum before oral measurements. The exercise sets its own uniform waiting interval.']
  ]
- return `<section class="card panel"><h2>Study references</h2><p>These fictional encounters use the updated NHA CCMA tables alongside supplemental clinical references. The stories and audio are teaching examples created for this simulator. Follow your instructor’s materials and local clinical policy in practice.</p><ul class="source">${ref.map(([url,title,desc])=>`<li>${link(url,title)} · ${desc}</li>`).join('')}</ul></section>`
+ return `<section class="card panel"><h2>Study references</h2><p>These fictional encounters use the updated NHA CCMA tables alongside supplemental clinical references. The lab exercise uses the supplied study ranges, including the same lipid cutoffs for older teens and adults. The clinical references below explain how tests and age-specific targets differ. The stories and audio are teaching examples created for this simulator. Follow your instructor’s materials and local clinical policy in practice.</p><ul class="source">${ref.map(([url,title,desc])=>`<li>${link(url,title)} · ${desc}</li>`).join('')}</ul></section>`
 }
 function pageHeading(name){
  return `<div class="toolbar"><h1 tabindex="-1">${name}</h1><button class="outlined btn" data-page="sim">Resume case</button></div>`
 }
 function guide(){
- const tabs=['Vital signs','Clinical skills','Interview','Sources']
- const text=guidePage===0?reference():guidePage===1?skillsGuide()+measurementGuide():guidePage===2?`<section class="card panel"><h2>Filing intake findings</h2><p>Listen to the speaker’s words and watch for changes in body language. Choose the line that best meets the current goal. Several questions can be reasonable at different points in the visit. Your first choice counts toward your score. If a question misses the goal, try another approach. Use the patient’s own words for uncertainty. Select each incoming reply to file it. You can revise an entry until you check the interview.</p>${compareNotes()}<p>For HPI, choose the note that stays closest to what the patient or caregiver said. For ROS, the chart fills in the symptom and body system. Record whether the symptom is present, denied or unclear. Your choice saves the entry. The correct section and details together earn one point.</p>${refTable(categories.map((x,i)=>[tag(i),categoryGuide[i]]))}<p>A parent can give the reason for a child’s visit and answer follow-up questions. File the initial reason as the chief complaint and the follow-up details in HPI. A parent’s own illness is family history. A child’s school routine goes under social history unless the finding explicitly describes employment status. Select the patient’s reply or an observation to file it. You can revisit a filed response before submitting. Notes appear in the EHR as you work.</p></section>`+intakeGuide():references()
- app.innerHTML=pageHeading('Study guide')+`<div class="topics">${tabs.map((t,i)=>`<button data-topic="${i}" aria-pressed="${guidePage===i}">${t}</button>`).join('')}</div>`+text
+ const tabs=['Vital signs','Clinical skills','Interview','Lab ranges','Sources']
+ const text=guidePage===0?reference():guidePage===1?skillsGuide()+measurementGuide():guidePage===2?`<section class="card panel"><h2>Filing intake findings</h2><p>Listen to the speaker’s words and watch for changes in body language. Choose the line that best meets the current goal. Several questions can be reasonable at different points in the visit. Your first choice counts toward your score. If a question misses the goal, try another approach. Use the patient’s own words for uncertainty. Select each incoming reply to file it. You can revise an entry until you check the interview.</p>${compareNotes()}<p>For HPI, choose the note that stays closest to what the patient or caregiver said. For ROS, the chart fills in the symptom and body system. Record whether the symptom is present, denied or unclear. Your choice saves the entry. The correct section and details together earn one point.</p>${refTable(categories.map((x,i)=>[tag(i),categoryGuide[i]]))}<p>A parent can give the reason for a child’s visit and answer follow-up questions. File the initial reason as the chief complaint and the follow-up details in HPI. A parent’s own illness is family history. A child’s school routine goes under social history unless the finding explicitly describes employment status. Select the patient’s reply or an observation to file it. You can revisit a filed response before submitting. Notes appear in the EHR as you work.</p></section>`+intakeGuide():guidePage===3?guideLabs15():references()
+ app.innerHTML=pageHeading('Study guide')+`<div class="topics labTopics15">${tabs.map((t,i)=>`<button data-topic="${i}" aria-pressed="${guidePage===i}">${t}</button>`).join('')}</div>`+text
 }
 function stats(){
  const t=s.stats
  const metric=(name,v)=>`<div class="metric">${name}<strong>${v}</strong></div>`
  const breakdown=(title,boxes,names)=>`<section class="card panel"><h2>${title}</h2>${boxes.map(([ok,n],i)=>`<div class="record"><div class="inline"><span>${names[i]}</span><span class="mini">${n?ok+' / '+n+' · ':''}${pct(ok,n)}</span></div><div class="track"><div style="width:${n?100*ok/n:0}%"></div></div></div>`).join('')}</section>`
  const misses=t.misses.map(({c,wrong})=>{
-   const topics=parts.filter((p,i)=>wrong.some(x=>['i','srf','v','pm','z','g','o','u','h'][i].includes(x[0])||x.startsWith('y'+i)))
+   const topics=parts.filter((p,i)=>wrong.some(x=>['i','srf','v','pm','z','g','o','u','h','l'][i].includes(x[0])||x.startsWith('y'+i)))
    return `<div class="review line"><div><b>Case ${num(c.n)} · ${esc(c.name)}</b><div class="mini">DOB ${displayDate(c.dob)} · ${wrong.length} missed · ${topics.join(', ')}</div></div><button class="outlined btn" data-retry="${c.n}">Retry missed</button></div>`
  }).join('')
  app.innerHTML=pageHeading('Progress')+practiceSummary()+`<section class="card panel"><div class="grid4">${metric('Cases completed',t.cases)}${metric('Accuracy',pct(t.correct,t.total))}${metric('Perfect cases',t.perfect)}${metric('Best streak',t.best)}</div>
  <p class="sub muted">${t.total?t.correct+' of '+t.total+' submitted answers correct. A perfect case adds one to your streak.':'Check your first set of answers to track accuracy.'}</p></section>
- <div class="two">${[...parts.slice(0,3),'Visit documentation','Rate, quality & conditions'].map((p,i)=>breakdown(p,t.by.slice(i*5,i*5+5),metricNames.slice(i*5,i*5+5))).join('')}${breakdown('Conversation & charting',t.by.slice(25),metricNames.slice(25))}${breakdown('By age group',t.byAge,groups.map(g=>g.ages))}</div>
+ <div class="two">${[...parts.slice(0,3),'Visit documentation','Rate, quality & conditions'].map((p,i)=>breakdown(p,t.by.slice(i*5,i*5+5),metricNames.slice(i*5,i*5+5))).join('')}${breakdown('Conversation & charting',t.by.slice(25,labMetricStart15),metricNames.slice(25,labMetricStart15))}${breakdown('Lab results',t.by.slice(labMetricStart15),metricNames.slice(labMetricStart15))}${breakdown('By age group',t.byAge,groups.map(g=>g.ages))}</div>
  <section class="card panel"><h2>Missed items</h2><p class="muted">${misses?'Retry missed items from up to 60 completed cases. Reviews preserve your original scores.':'Missed items appear here once you finish a case.'}</p>${misses}</section><div class="bottom"><span>Progress is saved in this browser.</span><button class="link red" data-do="reset">Reset progress</button></div>`
 }
 
@@ -8785,6 +9080,7 @@ function formatNote(v){
  12:'Practice the first response and clinician handoff. A specific number overrides the difficulty filter.',
  13:'Practice menstrual history in a full visit. The patient can report a date, describe a change or decline.',
  14:'Practice a prenatal visit. Enter the LMP or calculate a provisional due date when the dates are reliable.',
+ 17:'Classify blood results for patients aged 16 or older. Choose a panel or practice all 11 tests. Your clinic shift stays paused.',
  16:'Choose a patient with more than one pain location. Practice the interview, pain reports, medication list and due screens.',
  15:'Shuffle the full outpatient and urgent-care collection.',
  10:'Replay an outpatient visit or continue in random order.'
@@ -9118,7 +9414,7 @@ function stageButtons14(c){
 
 function roomHead12(c){
  const d=c.shift&&!c.retry?c.shift:null
- const kind=c.urgent?'Urgent care':c.ob?.dedicated?c.ob.prenatal?'Prenatal care':'Menstrual history':'Outpatient'
+ const kind=c.plan.length===1&&c.phase===labStep15?'Lab practice':c.urgent?'Urgent care':c.ob?.dedicated?c.ob.prenatal?'Prenatal care':'Menstrual history':'Outpatient'
  const job=c.retry?'Case review':d?'Day '+d.day+' · Patient '+d.index+' of '+d.limit:c.number?practiceCode(c.number):'Case '+num(c.n)
  const choose=c.retry?'<button data-do="end" class="link">End review</button>':d?'':c.number?'<button class="link" data-do="setup">Choose case</button>':ageMenu()
  return `<div class="visit12"><div class="tools12"><h1 tabindex="-1">${job}<span>${kind}</span></h1>
@@ -9624,7 +9920,7 @@ function render(scroll=false,keepSpace=false){
 }
 function navigate(dest){
  active=''
- if(dest==='guide')guidePage=s.c.phase===2?0:[1,5].includes(s.c.phase)?1:2
+ if(dest==='guide')guidePage=s.c.phase===labStep15?3:s.c.phase===2?0:[1,5].includes(s.c.phase)?1:2
  page=dest;render(true)
 }
 function fresh(){
@@ -9719,7 +10015,8 @@ function setup(){
  ['filter','Age group',['All age groups',...groups.map(g=>g.label+' · '+g.ages)],s.ageFilter,-1],
  ['mode','Vital signs focus',modes,s.mode,0],
  ['scheme','Adult blood pressure',schemes,s.scheme,0],
- ['level','Reading difficulty',levels,s.level,0]
+ ['level','Reading difficulty',levels,s.level,0],
+ ['labPanel15','Lab panel',labProfiles15,s.labPanel15||0,0]
  ]
  const counter=`<div id="acuityBox"><label>Urgent-care difficulty</label>${select('acuity','Urgent-care difficulty',['All difficulties','1 · First response','2 · Changing readings','3 · Competing priorities','4 · Complex handoff'],s.acuity||0)}</div>
  <div id="catalogBox"><label for="catalog">Visit number (optional)</label><input type="number" min="1" max="72000" step="1" id="catalog"><div class="mini">Leave blank for a shuffled case. Enter a VR number for one specific patient. The next case is random.</div></div>`
@@ -9727,7 +10024,8 @@ function setup(){
  const extra=`<div class="manageGame">${s.parked?'<button type="button" class="link" data-do="restorePrior">Resume previous visit</button>':''}<button type="button" class="link red" data-do="reset">Reset progress</button></div>`
  modal('Practice settings',input+counter+extra,
    '<button class="btn outlined" type="button" data-do="close">Cancel</button><button type="submit" class="primary">Apply settings</button>',()=>{
-    const [session,focus,ageFilter,mode,scheme,level]=fields.map(([id])=>Number($('#'+id).value))
+    const [session,focus,ageFilter,mode,scheme,level,labPanel]=fields.map(([id])=>Number($('#'+id).value))
+    if(session===labMode15)s.labPanel15=labPanel
     changeSession(session,focus,ageFilter,mode,scheme,level)
    })
  function notes(){
@@ -9739,11 +10037,13 @@ function setup(){
   $('#focusNote').textContent=['Due screenings for patients 8 and up.','Private history from age 12.','Private history from age 12.','Routine offer from age 13 through 64.','Practice ages 12 through 64.','Start with PHQ-2 from age 12.','Memory concerns in adults 65 and up.','Ages 8–11. Record observed actions and how worry affects the child’s day.','Chart the patient’s response and a date when available.','Confirmed pregnancy with a reliable LMP. Choose the date to file.'][$('#focus').value]
   lockAges($('#filter'),v,f)
   const m=Number($('#mode').value),g=Number($('#filter').value)
-  $('#modeBox').hidden=$('#levelBox').hidden=limited
+  $('#modeBox').hidden=limited
+  $('#labPanel15Box').hidden=v!==labMode15
+  $('#levelBox').hidden=limited&&v!==labMode15
   $('#schemeBox').hidden=limited||m>2||(g>=0&&g<6)
   $('#schemeNote').textContent=['Use the updated categories, including Elevated.','Practice older course materials using the previous NHA thresholds.','Classify both numbers against the age interval.'][$('#scheme').value]
   $('#modeNote').textContent=m===1?'BP, pulse and respirations from the NHA tables. Infant BP is omitted.':m===0?'Includes supplemental infant BP, oxygen and temperature ranges.':''
-  $('#levelNote').textContent=['Mix clear and borderline readings.','Practice readings away from the cutoffs.','Practice readings at or near the limits.'][$('#level').value]
+  $('#levelNote').textContent=v===labMode15?['Practice a mix of common results and boundary values.','Practice results away from the limits.','Practice values at or near cutoffs.'][$('#level').value]:['Mix clear and borderline readings.','Practice readings away from the cutoffs.','Practice readings at or near the limits.'][$('#level').value]
  }
  fields.forEach(([id])=>$('#'+id).onchange=notes)
  notes()
@@ -9755,7 +10055,7 @@ function reset(){
     clearVisitArchive();currentEncounter='';chartOpen=true;largeTablet=false;deckCache.clear();const unit=s.unit;s=empty();s.unit=unit;beginCareer(s);save();navigate('sim');toast('Day 1 · Guided visit started')
    })
 }
-const commands={showDay14,closeDay14,startDay14,reviewDay14,restorePrior,teach,signGrowth,fileOB,brief:fileBrief,check,next,setup,reset,download,listen:playBreath,clear:()=>classify(-1),close:()=>panel.close(),end:endCase}
+const commands={practiceLabs15,showDay14,closeDay14,startDay14,reviewDay14,restorePrior,teach,signGrowth,fileOB,brief:fileBrief,check,next,setup,reset,download,listen:playBreath,clear:()=>classify(-1),close:()=>panel.close(),end:endCase}
 $('#brand').onclick=()=>navigate('sim')
 $('#setup').onclick=setup
 panel.addEventListener('click',e=>{if(e.target===panel)panel.close()})
@@ -9769,7 +10069,7 @@ document.addEventListener('click',e=>{
  if(!b)return
  const d=b.dataset
  if(d.page){
-  if(b.textContent.trim()==='See sources'){guidePage=3;page='guide';active='';render(true)}
+  if(b.textContent.trim()==='See sources'){guidePage=4;page='guide';active='';render(true)}
   else navigate(d.page)
  }else if(d.unit){s.unit=d.unit;save();render()}
  else if(d.step!==undefined)goStep(Number(d.step))
@@ -9810,6 +10110,15 @@ document.addEventListener('keydown',e=>{
  if(!panel.open&&inRoom12(c)&&!checked(c)&&!active&&!largeTablet&&!e.target.closest('[contenteditable=true]')&&/^[a-f]$/.test(key)){
    const choice=$('.composer8 [data-index="'+(key.charCodeAt(0)-97)+'"]:enabled')
    if(choice){e.preventDefault();choice.click()}
+   return
+ }
+ if(!checked(c)&&c.phase===labStep15&&!panel.open&&!largeTablet&&(key==='i'||key==='o')){
+   const remaining=asked(c).filter(q=>!answered(c,q.id))
+   if(!remaining.length)return
+   e.preventDefault()
+   answer(remaining[0].id,key==='i'?0:1)
+   const el=remaining.length>1?$('#field'+remaining[1].id+' button'):$('[data-do="check"]')
+   el?.focus({preventScroll:true});el?.scrollIntoView({block:'nearest'})
    return
  }
  if(!checked(c)&&c.phase===0&&active&&/^[1-8]$/.test(key)){
